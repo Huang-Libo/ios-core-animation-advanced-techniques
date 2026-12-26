@@ -24,7 +24,7 @@
     CALayer *blueLayer = [CALayer layer];
     blueLayer.frame = CGRectMake(50, 50, 100, 100);
     blueLayer.contentsCenter = CGRectMake(0.5, 0.5, 0.0, 0.0);
-    blueLayer.contentsScale = [UIScreen mainScreen].scale;
+    blueLayer.contentsScale = self.layerView.traitCollection.displayScale;
     blueLayer.contents =
         (__bridge id)[UIImage imageNamed:@"Rounded.png"].CGImage;
     

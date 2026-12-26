@@ -21,6 +21,7 @@
 		01F9412016EB96840087E311 /* ScrollView.m in Sources */ = {isa = PBXBuildFile; fileRef = 01F9411F16EB96840087E311 /* ScrollView.m */; };
 		01F9412316EB9FA90087E311 /* Snowman.png in Resources */ = {isa = PBXBuildFile; fileRef = 01F9412116EB9FA90087E311 /* Snowman.png */; };
 		01F9412416EB9FA90087E311 /* Snowman@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01F9412216EB9FA90087E311 /* Snowman@2x.png */; };
+		A1B2C3D42C00000100000003 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42C00000100000002 /* SceneDelegate.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -44,6 +45,8 @@
 		01F9411F16EB96840087E311 /* ScrollView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ScrollView.m; sourceTree = "<group>"; };
 		01F9412116EB9FA90087E311 /* Snowman.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Snowman.png; sourceTree = "<group>"; };
 		01F9412216EB9FA90087E311 /* Snowman@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Snowman@2x.png"; sourceTree = "<group>"; };
+		A1B2C3D42C00000100000001 /* SceneDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		A1B2C3D42C00000100000002 /* SceneDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -66,6 +69,8 @@
 			children = (
 				01DFB6B616CC4CDE006A7A9F /* AppDelegate.h */,
 				01DFB6B716CC4CDE006A7A9F /* AppDelegate.m */,
+				A1B2C3D42C00000100000001 /* SceneDelegate.h */,
+				A1B2C3D42C00000100000002 /* SceneDelegate.m */,
 				01F9411E16EB96840087E311 /* ScrollView.h */,
 				01F9411F16EB96840087E311 /* ScrollView.m */,
 				01BFA95516DED7A800CA445C /* ViewController.h */,
@@ -195,6 +200,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				01DFB6C116CC4CDE006A7A9F /* AppDelegate.m in Sources */,
+				A1B2C3D42C00000100000003 /* SceneDelegate.m in Sources */,
 				01DFB6C616CC4CDE006A7A9F /* main.m in Sources */,
 				01BFA95716DED7A900CA445C /* ViewController.m in Sources */,
 				01F9412016EB96840087E311 /* ScrollView.m in Sources */,
@@ -230,7 +236,7 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.3;
 				ONLY_ACTIVE_ARCH = YES;
 				RUN_CLANG_STATIC_ANALYZER = YES;
 				SDKROOT = iphoneos;
@@ -256,7 +262,7 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.3;
 				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
 				RUN_CLANG_STATIC_ANALYZER = YES;
 				SDKROOT = iphoneos;
@@ -270,6 +276,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ScrollTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ScrollTest-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = ScrollTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -281,6 +288,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ScrollTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ScrollTest-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = ScrollTest;
 				WRAPPER_EXTENSION = app;
 			};

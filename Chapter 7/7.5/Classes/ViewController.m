@@ -24,13 +24,10 @@
     NSLog(@"Outside: %@", [self.layerView actionForLayer:self.layerView.layer forKey:@"backgroundColor"]);
     
     //begin animation block
-    [UIView beginAnimations:nil context:nil];
-    
-    //test layer action when inside of animation block
-    NSLog(@"Inside: %@", [self.layerView actionForLayer:self.layerView.layer forKey:@"backgroundColor"]);
-    
-    //end animation block
-    [UIView commitAnimations];
+    [UIView animateWithDuration:0.25 animations:^{
+        //test layer action when inside of animation block
+        NSLog(@"Inside: %@", [self.layerView actionForLayer:self.layerView.layer forKey:@"backgroundColor"]);
+    }];
 }
 
 @end

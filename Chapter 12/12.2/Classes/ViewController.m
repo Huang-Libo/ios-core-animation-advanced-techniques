@@ -89,7 +89,7 @@
     
     //rasterize
     cell.layer.shouldRasterize = YES;
-    cell.layer.rasterizationScale = [UIScreen mainScreen].scale;
+    cell.layer.rasterizationScale = tableView.traitCollection.displayScale;
     
     return cell;
 }

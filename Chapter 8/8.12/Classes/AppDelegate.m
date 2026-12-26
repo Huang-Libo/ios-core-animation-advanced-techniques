@@ -6,35 +6,20 @@
 //
 
 #import "AppDelegate.h"
-#import "FirstViewController.h"
-#import "SecondViewController.h"
-#import <QuartzCore/QuartzCore.h>
 
 @implementation AppDelegate
 
-- (BOOL)application:(UIApplication *)application
-didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-    self.window = [[UIWindow alloc] initWithFrame:[[UIScreen mainScreen] bounds]];
-    UIViewController *viewController1 = [[FirstViewController alloc] init];
-    UIViewController *viewController2 = [[SecondViewController alloc] init];
-    self.tabBarController = [[UITabBarController alloc] init];
-    self.tabBarController.viewControllers = @[viewController1, viewController2];
-    self.tabBarController.delegate = self;
-    self.window.rootViewController = self.tabBarController;
-    [self.window makeKeyAndVisible];
     return YES;
 }
 
-- (void)tabBarController:(UITabBarController *)tabBarController
- didSelectViewController:(UIViewController *)viewController
+- (UISceneConfiguration *)application:(UIApplication *)application
+configurationForConnectingSceneSession:(UISceneSession *)connectingSceneSession
+                              options:(UISceneConnectionOptions *)options
 {
-    //set up crossfade transition
-    CATransition *transition = [CATransition animation];
-    transition.type = kCATransitionFade;
-    
-    //apply transition to tab bar controller's view
-    [self.tabBarController.view.layer addAnimation:transition forKey:nil];
+    return [[UISceneConfiguration alloc] initWithName:@"Default Configuration"
+                                          sessionRole:connectingSceneSession.role];
 }
 
 @end

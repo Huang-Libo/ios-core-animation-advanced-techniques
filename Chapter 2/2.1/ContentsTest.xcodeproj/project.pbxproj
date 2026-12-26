@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		01DFB6C116CC4CDE006A7A9F /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DFB6B716CC4CDE006A7A9F /* AppDelegate.m */; };
+		A1B2C3D42C00000100000003 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42C00000100000002 /* SceneDelegate.m */; };
 		01DFB6C616CC4CDE006A7A9F /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DFB6BD16CC4CDE006A7A9F /* main.m */; };
 		01DFB6C716CC4CDE006A7A9F /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DFB6BF16CC4CDE006A7A9F /* ViewController.m */; };
 		01DFB6C816CC4CDE006A7A9F /* ViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6C016CC4CDE006A7A9F /* ViewController.xib */; };
@@ -25,6 +26,8 @@
 /* Begin PBXFileReference section */
 		01DFB6B616CC4CDE006A7A9F /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		01DFB6B716CC4CDE006A7A9F /* AppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		A1B2C3D42C00000100000001 /* SceneDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		A1B2C3D42C00000100000002 /* SceneDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
 		01DFB6BB16CC4CDE006A7A9F /* ContentsTest-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "ContentsTest-Info.plist"; sourceTree = "<group>"; };
 		01DFB6BC16CC4CDE006A7A9F /* ContentsTest-Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "ContentsTest-Prefix.pch"; sourceTree = "<group>"; };
 		01DFB6BD16CC4CDE006A7A9F /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
@@ -63,6 +66,8 @@
 			children = (
 				01DFB6B616CC4CDE006A7A9F /* AppDelegate.h */,
 				01DFB6B716CC4CDE006A7A9F /* AppDelegate.m */,
+				A1B2C3D42C00000100000001 /* SceneDelegate.h */,
+				A1B2C3D42C00000100000002 /* SceneDelegate.m */,
 				01DFB6BE16CC4CDE006A7A9F /* ViewController.h */,
 				01DFB6BF16CC4CDE006A7A9F /* ViewController.m */,
 				01DFB6C016CC4CDE006A7A9F /* ViewController.xib */,
@@ -190,6 +195,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				01DFB6C116CC4CDE006A7A9F /* AppDelegate.m in Sources */,
+				A1B2C3D42C00000100000003 /* SceneDelegate.m in Sources */,
 				01DFB6C616CC4CDE006A7A9F /* main.m in Sources */,
 				01DFB6C716CC4CDE006A7A9F /* ViewController.m in Sources */,
 			);
@@ -224,7 +230,7 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.3;
 				ONLY_ACTIVE_ARCH = YES;
 				RUN_CLANG_STATIC_ANALYZER = YES;
 				SDKROOT = iphoneos;
@@ -250,7 +256,7 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.3;
 				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
 				RUN_CLANG_STATIC_ANALYZER = YES;
 				SDKROOT = iphoneos;
@@ -264,6 +270,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ContentsTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ContentsTest-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = ContentsTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -275,6 +282,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ContentsTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ContentsTest-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = ContentsTest;
 				WRAPPER_EXTENSION = app;
 			};

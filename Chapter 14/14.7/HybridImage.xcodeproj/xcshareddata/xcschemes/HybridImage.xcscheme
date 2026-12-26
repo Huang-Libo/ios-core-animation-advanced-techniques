@@ -15,7 +15,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "01F7242D16BEBAF400DB1F0E"
-               BuildableName = "DrawingTest.app"
+               BuildableName = "HybridImage.app"
                BlueprintName = "HybridImage"
                ReferencedContainer = "container:HybridImage.xcodeproj">
             </BuildableReference>
@@ -33,7 +33,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "01F7242D16BEBAF400DB1F0E"
-            BuildableName = "DrawingTest.app"
+            BuildableName = "HybridImage.app"
             BlueprintName = "HybridImage"
             ReferencedContainer = "container:HybridImage.xcodeproj">
          </BuildableReference>
@@ -52,7 +52,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "01F7242D16BEBAF400DB1F0E"
-            BuildableName = "DrawingTest.app"
+            BuildableName = "HybridImage.app"
             BlueprintName = "HybridImage"
             ReferencedContainer = "container:HybridImage.xcodeproj">
          </BuildableReference>
@@ -70,7 +70,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "01F7242D16BEBAF400DB1F0E"
-            BuildableName = "DrawingTest.app"
+            BuildableName = "HybridImage.app"
             BlueprintName = "HybridImage"
             ReferencedContainer = "container:HybridImage.xcodeproj">
          </BuildableReference>

@@ -55,7 +55,7 @@ int main(int argc, const char * argv[])
                 
                 //convert to jpeg data
                 NSBitmapImageRep *imageRep = [[NSBitmapImageRep alloc] initWithCGImage:tileImage];
-                NSData *data = [imageRep representationUsingType:NSJPEGFileType properties:nil];
+                NSData *data = [imageRep representationUsingType:NSBitmapImageFileTypeJPEG properties:@{}];
                 CGImageRelease(tileImage);
                 
                 //save file

@@ -19,6 +19,7 @@
 		01F7243216BEBAF400DB1F0E /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01F7243116BEBAF400DB1F0E /* UIKit.framework */; };
 		01F7243416BEBAF400DB1F0E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01F7243316BEBAF400DB1F0E /* Foundation.framework */; };
 		01F7243616BEBAF400DB1F0E /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01F7243516BEBAF400DB1F0E /* CoreGraphics.framework */; };
+		A1B2C3D40006000000000003 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40006000000000002 /* SceneDelegate.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -39,6 +40,8 @@
 		01F7243116BEBAF400DB1F0E /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		01F7243316BEBAF400DB1F0E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		01F7243516BEBAF400DB1F0E /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		A1B2C3D40006000000000001 /* SceneDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		A1B2C3D40006000000000002 /* SceneDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -60,6 +63,8 @@
 			children = (
 				01DFB6B616CC4CDE006A7A9F /* AppDelegate.h */,
 				01DFB6B716CC4CDE006A7A9F /* AppDelegate.m */,
+				A1B2C3D40006000000000001 /* SceneDelegate.h */,
+				A1B2C3D40006000000000002 /* SceneDelegate.m */,
 				01DFB6BE16CC4CDE006A7A9F /* ViewController.h */,
 				01DFB6BF16CC4CDE006A7A9F /* ViewController.m */,
 				019D9CA317189278000E8594 /* ViewController.xib */,
@@ -186,6 +191,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				01DFB6C116CC4CDE006A7A9F /* AppDelegate.m in Sources */,
+				A1B2C3D40006000000000003 /* SceneDelegate.m in Sources */,
 				01DFB6C616CC4CDE006A7A9F /* main.m in Sources */,
 				01DFB6C716CC4CDE006A7A9F /* ViewController.m in Sources */,
 			);
@@ -220,7 +226,7 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.3;
 				ONLY_ACTIVE_ARCH = YES;
 				RUN_CLANG_STATIC_ANALYZER = YES;
 				SDKROOT = iphoneos;
@@ -246,7 +252,7 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.3;
 				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
 				RUN_CLANG_STATIC_ANALYZER = YES;
 				SDKROOT = iphoneos;
@@ -260,6 +266,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/Benchmark-Prefix.pch";
 				INFOPLIST_FILE = "Classes/Benchmark-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter14.example6";
 				PRODUCT_NAME = Benchmark;
 				WRAPPER_EXTENSION = app;
 			};
@@ -271,6 +278,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/Benchmark-Prefix.pch";
 				INFOPLIST_FILE = "Classes/Benchmark-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter14.example6";
 				PRODUCT_NAME = Benchmark;
 				WRAPPER_EXTENSION = app;
 			};

@@ -14,10 +14,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "01F7242D16BEBAF400DB1F0E"
-               BuildableName = "GLTest.app"
-               BlueprintName = "PVRTCTest"
-               ReferencedContainer = "container:PVRTCTest.xcodeproj">
+               BlueprintIdentifier = "01CA849F16EC001C00EB9C77"
+               BuildableName = "TileCutter"
+               BlueprintName = "TileCutter"
+               ReferencedContainer = "container:TileCutter.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -32,10 +32,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "01F7242D16BEBAF400DB1F0E"
-            BuildableName = "GLTest.app"
-            BlueprintName = "PVRTCTest"
-            ReferencedContainer = "container:PVRTCTest.xcodeproj">
+            BlueprintIdentifier = "01CA849F16EC001C00EB9C77"
+            BuildableName = "TileCutter"
+            BlueprintName = "TileCutter"
+            ReferencedContainer = "container:TileCutter.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </TestAction>
@@ -51,10 +51,10 @@
       <BuildableProductRunnable>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "01F7242D16BEBAF400DB1F0E"
-            BuildableName = "GLTest.app"
-            BlueprintName = "PVRTCTest"
-            ReferencedContainer = "container:PVRTCTest.xcodeproj">
+            BlueprintIdentifier = "01CA849F16EC001C00EB9C77"
+            BuildableName = "TileCutter"
+            BlueprintName = "TileCutter"
+            ReferencedContainer = "container:TileCutter.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <AdditionalOptions>
@@ -69,10 +69,10 @@
       <BuildableProductRunnable>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "01F7242D16BEBAF400DB1F0E"
-            BuildableName = "GLTest.app"
-            BlueprintName = "PVRTCTest"
-            ReferencedContainer = "container:PVRTCTest.xcodeproj">
+            BlueprintIdentifier = "01CA849F16EC001C00EB9C77"
+            BuildableName = "TileCutter"
+            BlueprintName = "TileCutter"
+            ReferencedContainer = "container:TileCutter.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

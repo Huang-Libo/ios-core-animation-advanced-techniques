@@ -7,6 +7,7 @@
 
 #import "ViewController.h"
 #import <QuartzCore/QuartzCore.h>
+#import <CoreMotion/CoreMotion.h>
 #import "chipmunk.h"
 
 @interface Crate : UIImageView
@@ -69,12 +70,13 @@
 
 @end
 
-@interface ViewController () <UIAccelerometerDelegate>
+@interface ViewController ()
 
 @property (nonatomic, weak) IBOutlet UIView *containerView;
 @property (nonatomic, assign) cpSpace *space;
 @property (nonatomic, strong) CADisplayLink *timer;
 @property (nonatomic, assign) CFTimeInterval lastStep;
+@property (nonatomic, strong) CMMotionManager *motionManager;
 
 @end
 
@@ -128,13 +130,29 @@
     [self.timer addToRunLoop:[NSRunLoop mainRunLoop]
                      forMode:NSDefaultRunLoopMode];
     
-    //update gravity using accelerometer
-    [UIAccelerometer sharedAccelerometer].delegate = self;
-    [UIAccelerometer sharedAccelerometer].updateInterval = 1/60.0;
+    //update gravity using CoreMotion accelerometer data
+    self.motionManager = [[CMMotionManager alloc] init];
+    self.motionManager.accelerometerUpdateInterval = 1 / 60.0;
+    if (self.motionManager.isAccelerometerAvailable)
+    {
+        __weak ViewController *weakSelf = self;
+        [self.motionManager startAccelerometerUpdatesToQueue:[NSOperationQueue mainQueue]
+                                                 withHandler:^(CMAccelerometerData *accelerometerData,
+                                                               NSError *error) {
+            if (accelerometerData)
+            {
+                [weakSelf updateGravityWithAcceleration:accelerometerData.acceleration];
+            }
+        }];
+    }
 }
 
-- (void)accelerometer:(UIAccelerometer *)accelerometer
-        didAccelerate:(UIAcceleration *)acceleration
+- (void)dealloc
+{
+    [self.motionManager stopAccelerometerUpdates];
+}
+
+- (void)updateGravityWithAcceleration:(CMAcceleration)acceleration
 {
     //update gravity
     cpSpaceSetGravity(self.space, cpv(acceleration.y * GRAVITY,

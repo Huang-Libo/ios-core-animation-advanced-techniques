@@ -24,7 +24,7 @@
     //create a text layer
     CATextLayer *textLayer = [CATextLayer layer];
     textLayer.frame = self.labelView.bounds;
-    textLayer.contentsScale = [UIScreen mainScreen].scale;
+    textLayer.contentsScale = self.labelView.traitCollection.displayScale;
     [self.labelView.layer addSublayer:textLayer];
     
     //set text attributes

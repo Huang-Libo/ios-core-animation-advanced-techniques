@@ -1,2 +1,15 @@
 # ios-core-animation-advanced-techniques
-https://www.informit.com/store/ios-core-animation-advanced-techniques-9780133440751
+
+[中文](README.zh.md)
+
+## About This Repository
+
+This repository contains the sample projects for *iOS Core Animation: Advanced Techniques* (Chapters 1–15), updated to build with Xcode 27.3 and run on the iOS 27.3 simulator. The examples cover layers, drawing, geometry, visual effects, animations, physics, and performance tuning, along with the macOS `TileCutter` utility. All projects have been verified to build and run successfully.
+
+## Book
+
+[iOS Core Animation: Advanced Techniques](https://www.informit.com/store/ios-core-animation-advanced-techniques-9780133440751) by Nick Lockwood (Addison-Wesley Professional, published 2013, ISBN 978-0-13-344075-1): An in-depth practical guide to Apple's Core Animation framework, covering layers, drawing, geometry, visual effects, implicit and explicit animations, physics, and performance tuning through sample code, diagrams, and explanations.
+
+## Related Resources
+
+- [iOS Core Animation: Advanced Techniques — Chinese Translation](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques): A Chinese translation of the book, organized by chapter and covering layers, animations, performance optimization, and related topics; suitable for side-by-side reading.

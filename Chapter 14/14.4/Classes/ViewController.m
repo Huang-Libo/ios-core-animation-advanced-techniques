@@ -8,7 +8,7 @@
 #import "ViewController.h"
 #import <QuartzCore/QuartzCore.h>
 
-@interface ViewController() <UICollectionViewDataSource>
+@interface ViewController() <UICollectionViewDataSource, CALayerDelegate>
 
 @property (nonatomic, copy) NSArray *imagePaths;
 @property (nonatomic, weak) IBOutlet UICollectionView *collectionView;
@@ -19,6 +19,8 @@
 
 - (void)viewDidLoad
 {
+    [super viewDidLoad];
+
     //set up data
     self.imagePaths =
         [[NSBundle mainBundle] pathsForResourcesOfType:@"png"
@@ -48,10 +50,11 @@
     {
         tileLayer = [CATiledLayer layer];
         tileLayer.frame = cell.bounds;
-        tileLayer.contentsScale = [UIScreen mainScreen].scale;
+        CGFloat scale = collectionView.traitCollection.displayScale;
+        tileLayer.contentsScale = scale;
         tileLayer.tileSize = CGSizeMake(
-            cell.bounds.size.width * [UIScreen mainScreen].scale,
-            cell.bounds.size.height * [UIScreen mainScreen].scale);
+            cell.bounds.size.width * scale,
+            cell.bounds.size.height * scale);
         tileLayer.delegate = self;
         [cell.contentView.layer addSublayer:tileLayer];
     }

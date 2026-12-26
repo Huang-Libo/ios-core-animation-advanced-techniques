@@ -1,0 +1,15 @@
+# ios-core-animation-advanced-techniques
+
+[English](README.md)
+
+## 本仓库内容
+
+本仓库包含《iOS Core Animation: Advanced Techniques》Chapter 1–15 的示例工程，并已适配 Xcode 27.3 与 iOS 27.3 模拟器。示例涵盖图层、绘制、几何、视觉效果、动画、物理模拟和性能调优等内容，另包含 macOS 命令行工具 `TileCutter`。所有工程均已通过构建和运行验证。
+
+## 书籍
+
+[iOS Core Animation: Advanced Techniques](https://www.informit.com/store/ios-core-animation-advanced-techniques-9780133440751)，作者 Nick Lockwood（Addison-Wesley Professional，2013 年出版，ISBN 978-0-13-344075-1）：深入讲解 Apple Core Animation 框架的实战指南，通过示例代码、图示和讲解覆盖图层、绘制、几何、视觉效果、隐式与显式动画、物理模拟及性能调优等内容。
+
+## 相关资源
+
+- [iOS-Core-Animation-Advanced-Techniques 中文翻译](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques)：本书的中文翻译版本，按章节整理了图层、动画与性能优化等内容，适合对照阅读。

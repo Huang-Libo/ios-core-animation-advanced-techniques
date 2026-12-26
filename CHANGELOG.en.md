@@ -4,24 +4,64 @@
 
 ## 2026-12-26
 
-### Chapter 1/1.1 — LayerTest
+### Chapters 1–15 — Full Compatibility Migration
 
-#### Fixes and Changes
+#### Common Changes
 
-- Raised the minimum deployment target in the Debug and Release configurations from iOS 6.1 to iOS 27.3, matching the highest SDK version available in the local Xcode 27.3 installation.
-- Replaced deprecated `UIScreen.mainScreen` and `UIWindow.initWithFrame:` with the `UIWindowScene` lifecycle, fixing the build failure caused by deprecation warnings being treated as errors.
-- Added `SceneDelegate.h` and `SceneDelegate.m` to create the application window and root view controller, and registered them in the project's compile target.
-- Updated `AppDelegate` and `LayerTest-Info.plist` to adopt the Scene configuration.
-- Used `PRODUCT_BUNDLE_IDENTIFIER` to manage the Bundle ID, removing the configuration warning in the newer Xcode.
-- Removed the obsolete `armv7` device capability requirement.
+- Raised the minimum deployment target for all 102 projects (101 iOS apps and 1 macOS command-line tool) to 27.3 in both Debug and Release configurations, including the upgrade of Chapter 1/1.1 from iOS 6.1, the target-level 5.0 overrides in `6.2`, `6.3`, and `6.4`, and the macOS 10.8 override in `6.11`.
+- Migrated all 101 iOS apps to the `UIWindowScene` lifecycle: added `SceneDelegate.h/.m`, updated `AppDelegate`, compile-target references, and `UIApplicationSceneManifest` in Info.plist while preserving each app's root view controller, orientations, and sample behavior.
+- Moved Bundle ID management in all 101 iOS apps to `PRODUCT_BUNDLE_IDENTIFIER`, set `CFBundleIdentifier` to `$(PRODUCT_BUNDLE_IDENTIFIER)`, and removed the obsolete `armv7` device capability requirement; the existing landscape-only configurations in `11.4` and `11.5` were preserved.
+- Fixed shared Schemes by renaming Schemes that did not match their targets and correcting `BuildableName` (`3.3`–`3.5`, `4.7`, `6.16`, `14.7`, `14.8`), added missing shared Schemes for `8.12` and `13.2`, and removed the legacy `-Wall` linker flag from `8.12`.
+- Migrated 102 XIB files in total: `Chapter 1/1.1/Classes/ViewController.xib` was manually converted by the user after Xcode prompted for the upgrade, which was an issue initially missed by the model; the model then proactively used Xcode 27.3's `ibtool --upgrade` to migrate all 101 XIB files in Chapters 2–15 (including both child-controller XIBs in `8.12` and the custom XIBs in `6.1`–`6.16`). All 102 XIBs preserve the original view hierarchy, colors, outlets, actions, and Auto Layout constraints, compile to NIBs, and were confirmed to display correctly in build and simulator runtime validation.
+- Kept `GCC_TREAT_WARNINGS_AS_ERRORS = YES` enabled across all iOS projects, fixing source and configuration diagnostics instead of globally disabling warnings.
 
-#### User-Provided Fix
+#### Specific Fixes
 
-- While opening the project in Xcode, the user was prompted to convert the legacy XIB and manually converted `Chapter 1/1.1/Classes/ViewController.xib` from the legacy Interface Builder archive format to the modern XIB document format (version 3.0, Xcode 8+ format), preserving the existing view hierarchy, colors, outlets, and Auto Layout constraints. The model initially missed this issue; future compatibility checks must proactively migrate legacy-format XIB files.
+- Chapter 1/1.1 — LayerTest: as the first repaired project, raised the minimum deployment target in both Debug and Release configurations from iOS 6.1 to iOS 27.3; replaced deprecated `UIScreen.mainScreen` and `UIWindow.initWithFrame:` with the `UIWindowScene` lifecycle, added `SceneDelegate`, and adopted the Scene configuration; managed the Bundle ID with `PRODUCT_BUNDLE_IDENTIFIER` and removed the `armv7` device capability requirement; its `ViewController.xib` was manually converted by the user after Xcode prompted, an issue initially missed by the model.
+- Chapter 2:  `2.5 DrawingTest` added `CALayerDelegate` conformance to `ViewController` and replaced deprecated `UIScreen.mainScreen.scale` with `layerView.traitCollection.displayScale`.
+- Chapter 3: `3.1 ClockFace` and `3.2 ClockFace` updated deprecated `NSCalendar` identifiers and calendar unit constants; `3.4 LayerTouchTest` and `3.5 LayerTouchTest` replaced `UIAlertView` with `UIAlertController`; `3.3`–`3.5` corrected Scheme filenames.
+- Chapter 4: `4.6 LCDClock` updated the calendar API; `4.7 GroupedAlpha` corrected its Scheme from `LayerTest` to `GroupedAlpha`.
+- Chapter 5: `5.1`–`5.10` had no additional source issues and completed the common migration, XIB upgrade, and runtime validation.
+- Chapter 6: `6.3 TextLayerTest` replaced `UIScreen.mainScreen.scale` with `labelView.traitCollection.displayScale`; `6.4 LayerLabel`, `6.9 ReflectionView`, and `6.10 ScrollView` added `[super awakeFromNib]` in `awakeFromNib`; `6.12 TileTest` added `CALayerDelegate` conformance and fixed its format string to `%02li` with `(long)` arguments; `6.14 GLTest` retained its OpenGL ES/GLKit demo and added `GLES_SILENCE_DEPRECATION` and `GLKIT_SILENCE_DEPRECATION` compatibility macros; `6.16 VideoTest` corrected its Scheme from `LayerTest` to `VideoTest`.
+- Chapter 6 `6.11 TileCutter` (macOS command-line tool): raised the minimum deployment target from macOS 10.8 to 27.3, replaced `NSJPEGFileType` with `NSBitmapImageFileTypeJPEG`, replaced `properties:nil` with `@{}`, and added a shared `TileCutter` Scheme.
+- Chapter 7: `7.5 ActionTest` replaced deprecated `beginAnimations:context:` / `commitAnimations` with block-based `animateWithDuration:animations:`.
+- Chapter 8: `8.3 AnimationDelegate`, `8.4 ClockFace`, and `8.15 StartStopTest` added `CAAnimationDelegate` conformance; `8.4` updated the calendar API; `8.12 TabBarTransition` retained its `UITabBarController` root, `FirstViewController`/`SecondViewController`, and `CATransition` switching animation, with a dedicated `SceneDelegate` and a shared Scheme.
+- Chapter 9: `9.1 RepeatTest` added `CAAnimationDelegate` conformance; the remaining projects completed the common migration.
+- Chapter 10: `10.5 EasedClock` updated the calendar API and added `CAAnimationDelegate` conformance; `10.6`–`10.8 BouncyBall` added `CAAnimationDelegate` conformance.
+- Chapter 11: `11.3 PhysicsTest`, `11.4 PhysicsTest`, and `11.5 SimulationTime` replaced the Chipmunk 6.1.x static library that only contained `i386/armv7/armv7s` with a universal simulator static library (`x86_64/arm64`) rebuilt from the official upstream Chipmunk 6.1.4 source using the iPhoneSimulator 27.3 SDK, and included the upstream `LICENSE.txt` (MIT).
+- Chapter 11: `11.4 PhysicsTest` and `11.5 SimulationTime` removed the `UIAccelerometer`/`UIAccelerometerDelegate` APIs obsoleted in iOS 27 and migrated to CoreMotion's `CMMotionManager`, preserving the `y/-x` gravity mapping; accelerometer updates start only when available, `CoreMotion.framework` is linked, and the landscape-only configurations remain unchanged.
+- Chapter 12: `12.2 Performance` replaced `UIScreen.mainScreen.scale` used for `rasterizationScale` with `tableView.traitCollection.displayScale`.
+- Chapter 13: `DrawingView` in `13.1 DrawingTest`, `13.2 DrawingTest`, `13.3 Chalkboard`, and `13.4 Chalkboard` added `[super awakeFromNib]` in `awakeFromNib`; `13.2` added a shared Scheme.
+- Chapter 14: `14.4 CarouselTest` added `CALayerDelegate` and `[super viewDidLoad]`, and replaced the tiled layer scale with `collectionView.traitCollection.displayScale`; `14.6 Benchmark` fixed `NSInteger` format arguments with `%03li` and `(long)`; `14.7 HybridImage` corrected its Scheme to `HybridImage` and fixed `BuildableName`; `14.8 PVRTCTest` corrected its Scheme to `PVRTCTest`, fixed `BuildableName`, and retained its OpenGL ES/GLKit texture demo with compatibility macros.
+- Chapter 15: `15.2 RoundedCorners` replaced `UIScreen.mainScreen.scale` with `layerView.traitCollection.displayScale`; `15.4 Parallax` and `15.5 Parallax` fixed `NSUInteger`/`NSInteger` log format arguments with `%lu`/`%li` and `(unsigned long)`/`(long)`.
 
 #### Verification
 
-- Debug clean build passed with no compiler warnings.
-- Release simulator build passed.
-- Installed and launched the app on the iPhone 18 Pro (iOS 27.3) simulator; the UI correctly displays the gray background, white container, and blue `CALayer`.
-- No application crash was found in the launch logs, and `git diff --check` passed.
+- Chapter 1/1.1 completed a clean Debug build with no compiler warnings and a Release simulator build; it was installed and launched on the iPhone 18 Pro (iOS 27.3) simulator, displaying the gray background, white container, and blue `CALayer`, with no crash in the launch logs.
+- Built the 101 projects in Chapters 2–15 for the Debug simulator; **101/101 passed**, including `6.11 TileCutter`, which was built and run successfully as a macOS tool.
+- Installed and launched the 100 iOS apps in Chapters 2–15 individually on the iPhone 18 Pro (iOS 27.3) simulator. Launch logs contained no crashes or uncaught exceptions; each app process was still alive before termination after its screenshot, and all 100 screenshots were inspected and showed correct UI. Every built product reported `MinimumOSVersion` as `27.3`.
+- Ran `TileCutter` with `Chapter 1/1.1/Images/Default-568h@2x.png` as input; it exited with code 0 and generated 15 non-empty JPEG tiles.
+- All 102/102 XIB files repository-wide use the modern `version="3.0"` document format with no legacy `<archive>` format remaining; compilation and simulator runtime validation confirmed that the XIB conversions preserved the original UI content.
+- `git diff --check` passed.
+
+#### Projects Covered
+
+Note: each example maps to the project directory `Chapter N/N.x`; the listed name is the Xcode target.
+
+| Chapter | Projects |
+| --- | --- |
+| Chapter 1 | `1.1 — LayerTest` |
+| Chapter 2 | `2.1 — ContentsTest`<br>`2.2 — ContentsGravity`<br>`2.3 — LayerSprites`<br>`2.4 — StretchableButtons`<br>`2.5 — DrawingTest` |
+| Chapter 3 | `3.1 — ClockFace`<br>`3.2 — ClockFace`<br>`3.3 — OverlapTest`<br>`3.4 — LayerTouchTest`<br>`3.5 — LayerTouchTest` |
+| Chapter 4 | `4.1 — ClipTest`<br>`4.2 — ClipTest`<br>`4.3 — ClipTest`<br>`4.4 — ShadowTest`<br>`4.5 — MaskTest`<br>`4.6 — LCDClock`<br>`4.7 — GroupedAlpha` |
+| Chapter 5 | `5.1 — LayerTest`<br>`5.2 — LayerTest`<br>`5.3 — LayerTest`<br>`5.4 — LayerTest`<br>`5.5 — LayerTest`<br>`5.6 — LayerTest`<br>`5.7 — LayerTest`<br>`5.8 — LayerTest`<br>`5.9 — CubeTest`<br>`5.10 — LightingTest` |
+| Chapter 6 | `6.1 — ShapeLayerTest`<br>`6.2 — TextLayerTest`<br>`6.3 — TextLayerTest`<br>`6.4 — LayerLabel`<br>`6.5 — CubeTest`<br>`6.6 — GradientTest`<br>`6.7 — GradientTest`<br>`6.8 — ReplicatorTest`<br>`6.9 — ReflectionTest`<br>`6.10 — ScrollTest`<br>`6.11 — TileCutter` (macOS command-line tool)<br>`6.12 — TileTest`<br>`6.13 — ParticleTest`<br>`6.14 — GLTest`<br>`6.15 — VideoTest`<br>`6.16 — VideoTest` |
+| Chapter 7 | `7.1 — AnimationTest`<br>`7.2 — TransactionTest`<br>`7.3 — CompletionTest`<br>`7.4 — DurationTest`<br>`7.5 — ActionTest`<br>`7.6 — CustomActionTest`<br>`7.7 — PresentationLayerTest` |
+| Chapter 8 | `8.1 — AnimationTest`<br>`8.2 — AnimationTest`<br>`8.3 — AnimationDelegate`<br>`8.4 — ClockFace`<br>`8.5 — KeyframeTest`<br>`8.6 — PathTest`<br>`8.7 — PathTest`<br>`8.8 — RotationTest`<br>`8.9 — RotationTest`<br>`8.10 — GroupTest`<br>`8.11 — TransitionTest`<br>`8.12 — TabBarTransition`<br>`8.13 — UIKitTransitionTest`<br>`8.14 — CustomTransition`<br>`8.15 — StartStopTest` |
+| Chapter 9 | `9.1 — RepeatTest`<br>`9.2 — AutoreverseTest`<br>`9.3 — TimeOffsetTest`<br>`9.4 — ManualAnimation` |
+| Chapter 10 | `10.1 — EasingTest`<br>`10.2 — UIKitEasing`<br>`10.3 — KeyframeTest`<br>`10.4 — EasingGraph`<br>`10.5 — EasedClock`<br>`10.6 — BouncyBall`<br>`10.7 — BouncyBall`<br>`10.8 — BouncyBall` |
+| Chapter 11 | `11.1 — TimerTest`<br>`11.2 — DisplayLinkTest`<br>`11.3 — PhysicsTest`<br>`11.4 — PhysicsTest`<br>`11.5 — SimulationTime` |
+| Chapter 12 | `12.1 — Performance`<br>`12.2 — Performance` |
+| Chapter 13 | `13.1 — DrawingTest`<br>`13.2 — DrawingTest`<br>`13.3 — Chalkboard`<br>`13.4 — Chalkboard` |
+| Chapter 14 | `14.1 — CarouselTest`<br>`14.2 — CarouselTest`<br>`14.3 — CarouselTest`<br>`14.4 — CarouselTest`<br>`14.5 — CarouselTest`<br>`14.6 — Benchmark`<br>`14.7 — HybridImage`<br>`14.8 — PVRTCTest` |
+| Chapter 15 | `15.1 — RoundedCorners`<br>`15.2 — RoundedCorners`<br>`15.3 — Parallax`<br>`15.4 — Parallax`<br>`15.5 — Parallax` |

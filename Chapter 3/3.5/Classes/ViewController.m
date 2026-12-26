@@ -41,20 +41,23 @@
     //get layer using hitTest
     if (layer == self.blueLayer)
     {
-        [[[UIAlertView alloc] initWithTitle:@"Inside Blue Layer"
-                                    message:nil
-                                   delegate:nil
-                          cancelButtonTitle:@"OK"
-                          otherButtonTitles:nil] show];
+        [self showLayerAlertWithTitle:@"Inside Blue Layer"];
     }
     else if (layer == self.layerView.layer)
     {
-        [[[UIAlertView alloc] initWithTitle:@"Inside White Layer"
-                                    message:nil
-                                   delegate:nil
-                          cancelButtonTitle:@"OK"
-                          otherButtonTitles:nil] show];
+        [self showLayerAlertWithTitle:@"Inside White Layer"];
     }
+}
+
+- (void)showLayerAlertWithTitle:(NSString *)title
+{
+    UIAlertController *alert = [UIAlertController alertControllerWithTitle:title
+                                                                   message:nil
+                                                            preferredStyle:UIAlertControllerStyleAlert];
+    [alert addAction:[UIAlertAction actionWithTitle:@"OK"
+                                              style:UIAlertActionStyleCancel
+                                            handler:nil]];
+    [self presentViewController:alert animated:YES completion:nil];
 }
 
 @end

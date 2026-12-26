@@ -5,6 +5,9 @@
 //  Copyright (c) 2013 Charcoal Design. All rights reserved.
 //
 
+#define GLES_SILENCE_DEPRECATION 1
+#define GLKIT_SILENCE_DEPRECATION 1
+
 #import "ViewController.h"
 #import <QuartzCore/QuartzCore.h>
 #import <GLKit/GLKit.h>

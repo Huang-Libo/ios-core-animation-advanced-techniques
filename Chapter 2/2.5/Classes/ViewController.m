@@ -8,7 +8,7 @@
 #import "ViewController.h"
 #import <QuartzCore/QuartzCore.h>
 
-@interface ViewController ()
+@interface ViewController () <CALayerDelegate>
 
 @property (nonatomic, weak) IBOutlet UIView *layerView;
 
@@ -29,7 +29,7 @@
     blueLayer.delegate = self;
     
     //ensure that layer backing image uses correct scale
-    blueLayer.contentsScale = [UIScreen mainScreen].scale;
+    blueLayer.contentsScale = self.layerView.traitCollection.displayScale;
     
     //add layer to our view
     [self.layerView.layer addSublayer:blueLayer];
