@@ -15,6 +15,10 @@
 - 使用 `PRODUCT_BUNDLE_IDENTIFIER` 管理 Bundle ID，消除新版 Xcode 的配置警告。
 - 移除过时的 `armv7` 设备能力要求。
 
+#### 用户手动补充
+
+- 用户在 Xcode 中打开工程时收到旧版 XIB 转换提示，随后手动将 `Chapter 1/1.1/Classes/ViewController.xib` 从旧版 Interface Builder 归档格式转换为现代 XIB 文档格式（version 3.0，Xcode 8+ 格式），保留原有视图层级、颜色、outlet 和 Auto Layout 约束。此项为模型最初遗漏的问题；后续兼容性检查必须由模型主动完成旧格式 XIB 的转换。
+
 #### 验证
 
 - Debug 干净构建通过，无编译警告。

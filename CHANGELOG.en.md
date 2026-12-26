@@ -15,6 +15,10 @@
 - Used `PRODUCT_BUNDLE_IDENTIFIER` to manage the Bundle ID, removing the configuration warning in the newer Xcode.
 - Removed the obsolete `armv7` device capability requirement.
 
+#### User-Provided Fix
+
+- While opening the project in Xcode, the user was prompted to convert the legacy XIB and manually converted `Chapter 1/1.1/Classes/ViewController.xib` from the legacy Interface Builder archive format to the modern XIB document format (version 3.0, Xcode 8+ format), preserving the existing view hierarchy, colors, outlets, and Auto Layout constraints. The model initially missed this issue; future compatibility checks must proactively migrate legacy-format XIB files.
+
 #### Verification
 
 - Debug clean build passed with no compiler warnings.
