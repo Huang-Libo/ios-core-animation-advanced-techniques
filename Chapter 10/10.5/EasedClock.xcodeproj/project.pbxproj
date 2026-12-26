@@ -295,7 +295,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/EasedClock-Prefix.pch";
 				INFOPLIST_FILE = "Classes/EasedClock-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter10.example5";
 				PRODUCT_NAME = EasedClock;
 				WRAPPER_EXTENSION = app;
 			};
@@ -307,7 +307,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/EasedClock-Prefix.pch";
 				INFOPLIST_FILE = "Classes/EasedClock-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter10.example5";
 				PRODUCT_NAME = EasedClock;
 				WRAPPER_EXTENSION = app;
 			};

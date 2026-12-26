@@ -270,7 +270,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/BouncyBall-Prefix.pch";
 				INFOPLIST_FILE = "Classes/BouncyBall-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter10.example8";
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				PRODUCT_NAME = BouncyBall;
 				WRAPPER_EXTENSION = app;
@@ -283,7 +283,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/BouncyBall-Prefix.pch";
 				INFOPLIST_FILE = "Classes/BouncyBall-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter10.example8";
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
 				PRODUCT_NAME = BouncyBall;
 				WRAPPER_EXTENSION = app;

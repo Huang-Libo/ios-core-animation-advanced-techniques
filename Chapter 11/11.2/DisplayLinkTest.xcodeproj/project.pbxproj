@@ -271,7 +271,7 @@
 				GCC_PREFIX_HEADER = "Classes/DisplayLinkTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/DisplayLinkTest-Info.plist";
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter11.example2";
 				PRODUCT_NAME = DisplayLinkTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -284,7 +284,7 @@
 				GCC_PREFIX_HEADER = "Classes/DisplayLinkTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/DisplayLinkTest-Info.plist";
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter11.example2";
 				PRODUCT_NAME = DisplayLinkTest;
 				WRAPPER_EXTENSION = app;
 			};

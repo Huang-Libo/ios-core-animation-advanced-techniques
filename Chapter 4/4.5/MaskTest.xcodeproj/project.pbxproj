@@ -278,7 +278,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/MaskTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/MaskTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter4.example5";
 				PRODUCT_NAME = MaskTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -290,7 +290,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/MaskTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/MaskTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter4.example5";
 				PRODUCT_NAME = MaskTest;
 				WRAPPER_EXTENSION = app;
 			};

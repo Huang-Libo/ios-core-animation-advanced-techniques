@@ -276,7 +276,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ReflectionTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ReflectionTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example9";
 				PRODUCT_NAME = ReflectionTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -288,7 +288,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ReflectionTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ReflectionTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example9";
 				PRODUCT_NAME = ReflectionTest;
 				WRAPPER_EXTENSION = app;
 			};

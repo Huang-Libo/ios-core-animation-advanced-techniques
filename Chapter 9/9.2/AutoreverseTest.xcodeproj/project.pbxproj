@@ -270,7 +270,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/AutoreverseTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/AutoreverseTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter9.example2";
 				PRODUCT_NAME = AutoreverseTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -282,7 +282,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/AutoreverseTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/AutoreverseTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter9.example2";
 				PRODUCT_NAME = AutoreverseTest;
 				WRAPPER_EXTENSION = app;
 			};

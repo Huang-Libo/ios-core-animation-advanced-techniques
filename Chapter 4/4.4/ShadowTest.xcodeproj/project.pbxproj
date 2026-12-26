@@ -270,7 +270,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ShadowTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ShadowTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter4.example4";
 				PRODUCT_NAME = ShadowTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -282,7 +282,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ShadowTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ShadowTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter4.example4";
 				PRODUCT_NAME = ShadowTest;
 				WRAPPER_EXTENSION = app;
 			};

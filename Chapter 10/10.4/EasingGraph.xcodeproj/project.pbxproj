@@ -262,7 +262,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/EasingGraph-Prefix.pch";
 				INFOPLIST_FILE = "Classes/EasingGraph-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter10.example4";
 				PRODUCT_NAME = EasingGraph;
 				WRAPPER_EXTENSION = app;
 			};
@@ -274,7 +274,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/EasingGraph-Prefix.pch";
 				INFOPLIST_FILE = "Classes/EasingGraph-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter10.example4";
 				PRODUCT_NAME = EasingGraph;
 				WRAPPER_EXTENSION = app;
 			};

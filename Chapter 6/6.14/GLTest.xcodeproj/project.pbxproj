@@ -275,7 +275,7 @@
 					"GLKIT_SILENCE_DEPRECATION=1",
 				);
 				INFOPLIST_FILE = "Classes/GLTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example14";
 				PRODUCT_NAME = GLTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -292,7 +292,7 @@
 					"GLKIT_SILENCE_DEPRECATION=1",
 				);
 				INFOPLIST_FILE = "Classes/GLTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example14";
 				PRODUCT_NAME = GLTest;
 				WRAPPER_EXTENSION = app;
 			};

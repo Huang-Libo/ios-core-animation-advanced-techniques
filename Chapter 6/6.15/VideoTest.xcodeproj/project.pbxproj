@@ -278,7 +278,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/VideoTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/VideoTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example15";
 				PRODUCT_NAME = VideoTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -290,7 +290,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/VideoTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/VideoTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example15";
 				PRODUCT_NAME = VideoTest;
 				WRAPPER_EXTENSION = app;
 			};

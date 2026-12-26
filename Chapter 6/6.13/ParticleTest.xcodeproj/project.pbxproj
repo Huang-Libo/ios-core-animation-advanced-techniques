@@ -266,7 +266,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ParticleTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ParticleTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example13";
 				PRODUCT_NAME = ParticleTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -278,7 +278,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ParticleTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ParticleTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example13";
 				PRODUCT_NAME = ParticleTest;
 				WRAPPER_EXTENSION = app;
 			};

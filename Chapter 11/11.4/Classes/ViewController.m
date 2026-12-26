@@ -103,6 +103,8 @@
 
 - (void)viewDidLoad
 {
+    [super viewDidLoad];
+
     //invert view coordinate system to match physics
     self.containerView.layer.geometryFlipped = YES;
     

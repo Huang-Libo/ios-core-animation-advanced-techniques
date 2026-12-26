@@ -262,7 +262,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/OverlapTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/OverlapTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter3.example3";
 				PRODUCT_NAME = OverlapTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -274,7 +274,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/OverlapTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/OverlapTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter3.example3";
 				PRODUCT_NAME = OverlapTest;
 				WRAPPER_EXTENSION = app;
 			};

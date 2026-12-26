@@ -46,6 +46,8 @@
 
 - (void)viewDidLayoutSubviews
 {
+    [super viewDidLayoutSubviews];
+
     [self updateLayers];
 }
 

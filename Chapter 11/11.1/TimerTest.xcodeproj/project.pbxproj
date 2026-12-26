@@ -271,7 +271,7 @@
 				GCC_PREFIX_HEADER = "Classes/TimerTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/TimerTest-Info.plist";
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter11.example1";
 				PRODUCT_NAME = TimerTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -284,7 +284,7 @@
 				GCC_PREFIX_HEADER = "Classes/TimerTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/TimerTest-Info.plist";
 				LIBRARY_SEARCH_PATHS = "$(inherited)";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter11.example1";
 				PRODUCT_NAME = TimerTest;
 				WRAPPER_EXTENSION = app;
 			};

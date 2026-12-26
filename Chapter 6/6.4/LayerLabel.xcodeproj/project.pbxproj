@@ -269,7 +269,7 @@
 				GCC_PREFIX_HEADER = "Classes/LayerLabel-Prefix.pch";
 				INFOPLIST_FILE = "Classes/LayerLabel-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 27.3;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example4";
 				PRODUCT_NAME = LayerLabel;
 				WRAPPER_EXTENSION = app;
 			};
@@ -282,7 +282,7 @@
 				GCC_PREFIX_HEADER = "Classes/LayerLabel-Prefix.pch";
 				INFOPLIST_FILE = "Classes/LayerLabel-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 27.3;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example4";
 				PRODUCT_NAME = LayerLabel;
 				WRAPPER_EXTENSION = app;
 			};

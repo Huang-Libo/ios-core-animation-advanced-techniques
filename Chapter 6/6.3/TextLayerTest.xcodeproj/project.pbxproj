@@ -267,7 +267,7 @@
 				GCC_PREFIX_HEADER = "Classes/TextLayerTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/TextLayerTest-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 27.3;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example3";
 				PRODUCT_NAME = TextLayerTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -280,7 +280,7 @@
 				GCC_PREFIX_HEADER = "Classes/TextLayerTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/TextLayerTest-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 27.3;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example3";
 				PRODUCT_NAME = TextLayerTest;
 				WRAPPER_EXTENSION = app;
 			};

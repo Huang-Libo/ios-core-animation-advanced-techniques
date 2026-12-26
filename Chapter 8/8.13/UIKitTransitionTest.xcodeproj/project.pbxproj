@@ -294,7 +294,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/UIKitTransitionTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/UIKitTransitionTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter8.example13";
 				PRODUCT_NAME = UIKitTransitionTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -306,7 +306,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/UIKitTransitionTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/UIKitTransitionTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter8.example13";
 				PRODUCT_NAME = UIKitTransitionTest;
 				WRAPPER_EXTENSION = app;
 			};

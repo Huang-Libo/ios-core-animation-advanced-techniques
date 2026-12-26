@@ -518,7 +518,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/TileTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/TileTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example12";
 				PRODUCT_NAME = TileTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -530,7 +530,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/TileTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/TileTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter6.example12";
 				PRODUCT_NAME = TileTest;
 				WRAPPER_EXTENSION = app;
 			};

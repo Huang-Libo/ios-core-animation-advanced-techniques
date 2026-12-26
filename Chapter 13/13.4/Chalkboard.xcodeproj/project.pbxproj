@@ -276,7 +276,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/Chalkboard-Prefix.pch";
 				INFOPLIST_FILE = "Classes/Chalkboard-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter13.example4";
 				PRODUCT_NAME = Chalkboard;
 				WRAPPER_EXTENSION = app;
 			};
@@ -288,7 +288,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/Chalkboard-Prefix.pch";
 				INFOPLIST_FILE = "Classes/Chalkboard-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter13.example4";
 				PRODUCT_NAME = Chalkboard;
 				WRAPPER_EXTENSION = app;
 			};

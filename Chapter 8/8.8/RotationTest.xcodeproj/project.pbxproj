@@ -270,7 +270,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/RotationTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/RotationTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter8.example8";
 				PRODUCT_NAME = RotationTest;
 				WRAPPER_EXTENSION = app;
 			};
@@ -282,7 +282,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/RotationTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/RotationTest-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter8.example8";
 				PRODUCT_NAME = RotationTest;
 				WRAPPER_EXTENSION = app;
 			};

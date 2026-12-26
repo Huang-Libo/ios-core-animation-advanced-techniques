@@ -10,9 +10,9 @@
 
 - 将全部 102 个工程（101 个 iOS 应用和 1 个 macOS 命令行工具）的 Debug、Release 最低支持版本统一提升至 27.3，包括 Chapter 1/1.1 从 iOS 6.1 的升级、`6.2`、`6.3`、`6.4` 的 target 级 5.0 覆盖和 `6.11` 的 macOS 10.8 覆盖。
 - 将 101 个 iOS 应用全部迁移到 `UIWindowScene` 生命周期：新增 `SceneDelegate.h/.m`，更新 `AppDelegate`、编译目标引用和 Info.plist 中的 `UIApplicationSceneManifest`，保持原有根视图控制器、方向和示例行为。
-- 101 个 iOS 应用的 Bundle ID 全部改由 `PRODUCT_BUNDLE_IDENTIFIER` 管理，`CFBundleIdentifier` 使用 `$(PRODUCT_BUNDLE_IDENTIFIER)`，并移除过时的 `armv7` 设备能力要求；保留 `11.4`、`11.5` 原有的横屏配置。
+- 101 个 iOS 应用的 Bundle ID 全部改由 `PRODUCT_BUNDLE_IDENTIFIER` 管理，统一设置为唯一的 `com.charcoaldesign.chapter<N>.example<M>`，`CFBundleIdentifier` 使用 `$(PRODUCT_BUNDLE_IDENTIFIER)`，并移除过时的 `armv7` 设备能力要求；保留 `11.4`、`11.5` 原有的横屏配置。
 - 修正共享 Scheme：重命名与 target 不一致的 Scheme 并修正 `BuildableName`（`3.3`–`3.5`、`4.7`、`6.16`、`14.7`、`14.8`），为缺失共享 Scheme 的 `8.12` 和 `13.2` 补齐 Scheme；移除 `8.12` 遗留的 `-Wall` 链接参数。
-- 共迁移 102 个 XIB：`Chapter 1/1.1/Classes/ViewController.xib` 由用户根据 Xcode 提示手动从旧版 Interface Builder 归档格式转换为现代 XIB 文档格式（version 3.0，Xcode 8+ 格式），这是模型最初遗漏的问题；模型随后主动使用 Xcode 27.3 的 `ibtool --upgrade` 迁移了 Chapter 2–15 的全部 101 个 XIB（包括 `8.12` 的两个子控制器 XIB 及 `6.1`–`6.16` 的自定义 XIB）。所有 102 个 XIB 均保留原有视图层级、颜色、outlet、action 和 Auto Layout 约束，全部可编译为 NIB，并在编译和模拟器运行验证中确认显示正常。
+- 共迁移 102 个 XIB：`Chapter 1/1.1/Classes/ViewController.xib` 由用户根据 Xcode 提示手动从旧版 Interface Builder 归档格式转换为现代 XIB 文档格式（version 3.0，Xcode 8+ 格式），这是模型最初遗漏的问题；模型随后主动使用 Xcode 27.3 的 `ibtool --upgrade` 迁移了 Chapter 2–15 的全部 101 个 XIB（包括 `8.12` 的两个子控制器 XIB 及 `6.1`–`6.16` 的自定义 XIB）。所有 102 个 XIB 均已移除旧版 `variant="6xAndEarlier"` 画布标记和旧模拟屏幕尺寸，统一使用现代 `retina6_12` 设备画布；原有视图层级、颜色、outlet、action 和 Auto Layout 约束均保留，全部可编译为 NIB，并在编译和模拟器运行验证中确认显示正常。
 - 所有 iOS 工程继续启用 `GCC_TREAT_WARNINGS_AS_ERRORS = YES`，通过修复源码和配置消除诊断，而不是全局关闭警告。
 
 #### 专项修复
@@ -28,21 +28,21 @@
 - Chapter 8：`8.3 AnimationDelegate`、`8.4 ClockFace`、`8.15 StartStopTest` 补充 `CAAnimationDelegate` 协议声明；`8.4` 更新日历 API；`8.12 TabBarTransition` 保留 `UITabBarController` 根控制器、`FirstViewController`/`SecondViewController` 和 `CATransition` 切换动画，使用专用 `SceneDelegate` 并补齐共享 Scheme。
 - Chapter 9：`9.1 RepeatTest` 补充 `CAAnimationDelegate` 协议声明；其余工程完成通用迁移。
 - Chapter 10：`10.5 EasedClock` 更新日历 API 并补充 `CAAnimationDelegate` 协议声明；`10.6`–`10.8 BouncyBall` 补充 `CAAnimationDelegate` 协议声明。
-- Chapter 11：`11.3 PhysicsTest`、`11.4 PhysicsTest`、`11.5 SimulationTime` 将仅含 `i386/armv7/armv7s` 的 Chipmunk 6.1.x 静态库替换为使用上游 Chipmunk 6.1.4 官方源码和 iPhoneSimulator 27.3 SDK 重编的 `x86_64/arm64` 通用模拟器静态库，并附带上游 `LICENSE.txt`（MIT）。
+- Chapter 11：`11.3 PhysicsTest`、`11.4 PhysicsTest`、`11.5 SimulationTime` 将仅含 `i386/armv7/armv7s` 的 Chipmunk 6.1.x 静态库替换为使用上游 Chipmunk 6.1.4 官方源码分别基于 iPhoneOS 27.3 SDK（arm64）与 iPhoneSimulator 27.3 SDK（x86_64/arm64）重编的 `Chipmunk.xcframework`，同时支持真机与模拟器链接，并附带上游 `LICENSE.txt`（MIT）；三个工程的 `viewDidLoad` 同时补齐 `[super viewDidLoad]`。
 - Chapter 11：`11.4 PhysicsTest`、`11.5 SimulationTime` 移除 iOS 27 已废止的 `UIAccelerometer`/`UIAccelerometerDelegate`，迁移到 CoreMotion 的 `CMMotionManager`，保持 `y/-x` 重力映射；仅在加速计可用时启动更新，链接 `CoreMotion.framework`，并保留原横屏配置。
 - Chapter 12：`12.2 Performance` 将 `rasterizationScale` 使用的 `UIScreen.mainScreen.scale` 替换为 `tableView.traitCollection.displayScale`。
 - Chapter 13：`13.1 DrawingTest`、`13.2 DrawingTest`、`13.3 Chalkboard`、`13.4 Chalkboard` 的 `DrawingView` 在 `awakeFromNib` 中补充 `[super awakeFromNib]`；`13.2` 补齐共享 Scheme。
-- Chapter 14：`14.4 CarouselTest` 补充 `CALayerDelegate`、`[super viewDidLoad]`，并将 tiled layer 的缩放替换为 `collectionView.traitCollection.displayScale`；`14.6 Benchmark` 使用 `%03li` 与 `(long)` 修正 `NSInteger` 格式串；`14.7 HybridImage` 将 Scheme 更正为 `HybridImage` 并修正 `BuildableName`；`14.8 PVRTCTest` 将 Scheme 更正为 `PVRTCTest`、修正 `BuildableName`，并保留原 OpenGL ES/GLKit 纹理演示同时配置兼容宏。
-- Chapter 15：`15.2 RoundedCorners` 将 `UIScreen.mainScreen.scale` 替换为 `layerView.traitCollection.displayScale`；`15.4 Parallax`、`15.5 Parallax` 使用 `%lu`/`%li` 与 `(unsigned long)`/`(long)` 修正 `NSUInteger`/`NSInteger` 日志格式串。
+- Chapter 14：`14.1`、`14.2`、`14.3`、`14.5` 的 `viewDidLoad` 补齐 `[super viewDidLoad]`；`14.4 CarouselTest` 补充 `CALayerDelegate`、`[super viewDidLoad]`，并将 tiled layer 的缩放替换为 `collectionView.traitCollection.displayScale`；`14.6 Benchmark` 使用 `%03li` 与 `(long)` 修正 `NSInteger` 格式串；`14.7 HybridImage` 将 Scheme 更正为 `HybridImage` 并修正 `BuildableName`；`14.8 PVRTCTest` 将 Scheme 更正为 `PVRTCTest`、修正 `BuildableName`，并保留原 OpenGL ES/GLKit 纹理演示同时配置兼容宏。
+- Chapter 15：`15.2 RoundedCorners` 将 `UIScreen.mainScreen.scale` 替换为 `layerView.traitCollection.displayScale`；`15.4 Parallax`、`15.5 Parallax` 的 `viewDidLayoutSubviews` 补充 `[super viewDidLayoutSubviews]`，并使用 `%lu`/`%li` 与 `(unsigned long)`/`(long)` 修正 `NSUInteger`/`NSInteger` 日志格式串。
 
 #### 验证
 
-- Chapter 1/1.1 完成 Debug 干净构建（无编译警告）和 Release 模拟器构建；在 iPhone 18 Pro（iOS 27.3）模拟器安装并启动，界面正常显示灰色背景、白色容器及蓝色 `CALayer`，启动日志无崩溃。
-- Chapter 2–15 的 101 个工程执行 Debug 模拟器构建，结果 **101/101 通过**；其中 `6.11 TileCutter` 使用 macOS 构建并运行成功。
-- Chapter 2–15 的 100 个 iOS 应用逐个安装并启动到 iPhone 18 Pro（iOS 27.3）模拟器，启动日志无崩溃或未捕获异常，截图后应用进程仍存活，100 张截图逐项检查界面正常；构建产物的 `MinimumOSVersion` 均为 `27.3`。
+- 使用 Xcode 27.3 对全部 102 个工程执行 Debug 构建（iOS 工程使用 iPhone 18 Pro / iOS 27.3 模拟器），结果 **102/102 通过，编译器警告为 0**；其中 `6.11 TileCutter` 使用 macOS 构建并运行成功，Chapter 1/1.1 另完成 Release 模拟器构建。
+- Chapter 11 的 `11.3`、`11.4`、`11.5` 另行通过 `generic/platform=iOS` 真机 arm64 构建，验证 `Chipmunk.xcframework` 的真机切片可正常链接。
+- 101 个 iOS 应用逐个安装并启动到 iPhone 18 Pro（iOS 27.3）模拟器，启动日志无崩溃或未捕获异常，截图后应用进程仍存活，101 张截图逐项检查界面正常；101 个 Bundle ID 全部唯一，构建产物的 `MinimumOSVersion` 均为 `27.3`。
 - `TileCutter` 以 `Chapter 1/1.1/Images/Default-568h@2x.png` 为输入运行退出码为 0，成功生成 15 张非空 JPEG 切片。
-- 全仓库 102/102 个 XIB 均为现代 `version="3.0"` 文档格式，无旧版 `<archive>` 格式残留；编译和模拟器运行验证确认 XIB 转换保留了原有界面内容。
-- `git diff --check` 通过。
+- 全仓库 102/102 个 XIB 均为现代 `version="3.0"` 文档格式和 `retina6_12` 设备画布，无旧版 `<archive>`、`variant="6xAndEarlier"` 或旧模拟屏幕尺寸残留；逐个 `ibtool --compile` 无错误或警告，编译和模拟器运行验证确认保留原有界面内容。
+- 静态扫描确认全部 UIKit 生命周期重写均调用对应 `super` 方法且无重复 Bundle ID；`git diff --check` 通过。
 
 #### 涉及工程清单
 
