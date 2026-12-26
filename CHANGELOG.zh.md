@@ -17,6 +17,7 @@
 - 修正 `4.6 LCDClock` 中 `LCDClock-Info.plist` 的文件引用：将 `sourceTree` 从 `<group>` 改为 `SOURCE_ROOT`，避免解析为不存在的 `Classes/Classes/LCDClock-Info.plist` 并在 Xcode 中显示为红色文件。
 - 将 Chapter 1～9 顶层目录统一补零为 `Chapter 01`～`Chapter 09`，保证 shell、Finder 和 Xcode 中目录按章节顺序排列，并同步更新本文档中的工程路径与工程清单章节引用。
 - 为全部 101 个 iOS 应用设置带示例编号前缀的 `CFBundleDisplayName`（例如 `7.1 AnimationTest`），保持 target、产品名和 Scheme 不变，便于在模拟器主屏幕快速识别和启动对应示例。
+- 将 `3.4`、`3.5`、`7.1`、`7.2`、`7.3`、`7.6`、`8.5`、`10.3` 中由代码创建并加入图层树的自定义 `CALayer` 属性由 `weak` 改为 `strong`，修复图层在显示前被释放导致蓝色方块不显示，以及 `7.1`～`7.3` 点击 Change Color 后没有可见变化的问题。
 - 所有 iOS 工程继续启用 `GCC_TREAT_WARNINGS_AS_ERRORS = YES`，通过修复源码和配置消除诊断，而不是全局关闭警告。
 
 #### 专项修复
@@ -43,7 +44,7 @@
 
 - 使用 Xcode 27.3 对全部 102 个工程执行 Debug 构建（iOS 工程使用 iPhone 18 Pro / iOS 27.3 模拟器），结果 **102/102 通过，编译器警告为 0**；其中 `6.11 TileCutter` 使用 macOS 构建并运行成功，Chapter 01/1.1 另完成 Release 模拟器构建。
 - Chapter 11 的 `11.3`、`11.4`、`11.5` 另行通过 `generic/platform=iOS` 真机 arm64 构建，验证 `Chipmunk.xcframework` 的真机切片可正常链接。
-- 101 个 iOS 应用逐个安装并启动到 iPhone 18 Pro（iOS 27.3）模拟器，启动日志无崩溃或未捕获异常，截图后应用进程仍存活，101 张截图逐项检查界面正常；101 个 Bundle ID 全部唯一，构建产物的 `MinimumOSVersion` 均为 `27.3`，构建产物及模拟器已安装应用的 `CFBundleDisplayName` 均带示例编号前缀（如 `7.1 AnimationTest`）。
+- 101 个 iOS 应用逐个安装并启动到 iPhone 18 Pro（iOS 27.3）模拟器，启动日志无崩溃或未捕获异常，截图后应用进程仍存活，101 张截图逐项检查界面正常；101 个 Bundle ID 全部唯一，构建产物的 `MinimumOSVersion` 均为 `27.3`，构建产物及模拟器已安装应用的 `CFBundleDisplayName` 均带示例编号前缀（如 `7.1 AnimationTest`）。修复 `weak CALayer` 后重新构建并运行 `3.4`、`3.5`、`7.1`、`7.2`、`7.3`、`7.6`、`8.5`、`10.3`，8 个示例的蓝色方块均正常显示，并更新保留截图。
 - `TileCutter` 以 `Chapter 01/1.1/Images/Default-568h@2x.png` 为输入运行退出码为 0，成功生成 15 张非空 JPEG 切片。
 - 全仓库 102/102 个 XIB 均为现代 `version="3.0"` 文档格式和与应用方向匹配的 `retina6_12` 设备画布，无旧版 `<archive>`、`variant="6xAndEarlier"` 或旧模拟屏幕尺寸残留；根视图尺寸与画布一致（393×852 竖屏或 852×393 横屏），39 个 Auto Layout XIB 最大约束残差约 `0.0007`，62 个 autoresizing XIB 及全部根/子视图 frame 已同步迁移；逐个 `ibtool --compile` 无错误或警告，编译和模拟器运行验证确认保留原有界面内容。
 - 工程结构审计确认全部 102 个工程均可被 `xcodebuild -list` 正常打开且只有唯一匹配 Scheme；619 个分组与 2137 个文件引用均解析成功、无缺失本地路径，XIB 引用的图片和自定义类和编译阶段源码均完整；全部 UIKit 生命周期重写均调用对应 `super` 方法、101 个 Bundle ID 唯一、所有 `Classes` 分组路径均存在且 Chapter 11 不再包含失效的 `LIBRARY_SEARCH_PATHS`；`git diff --check` 通过。
