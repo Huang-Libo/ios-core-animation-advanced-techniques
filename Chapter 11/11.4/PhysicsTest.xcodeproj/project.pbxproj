@@ -344,10 +344,6 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/PhysicsTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/PhysicsTest-Info.plist";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"\"$(SRCROOT)/Chipmunk-iPhone\"",
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter11.example4";
 				PRODUCT_NAME = PhysicsTest;
 				WRAPPER_EXTENSION = app;
@@ -360,10 +356,6 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/PhysicsTest-Prefix.pch";
 				INFOPLIST_FILE = "Classes/PhysicsTest-Info.plist";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"\"$(SRCROOT)/Chipmunk-iPhone\"",
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter11.example4";
 				PRODUCT_NAME = PhysicsTest;
 				WRAPPER_EXTENSION = app;

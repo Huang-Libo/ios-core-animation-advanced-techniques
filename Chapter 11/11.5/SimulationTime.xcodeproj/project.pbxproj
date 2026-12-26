@@ -344,10 +344,6 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/SimulationTime-Prefix.pch";
 				INFOPLIST_FILE = "Classes/SimulationTime-Info.plist";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"\"$(SRCROOT)/Chipmunk-iPhone\"",
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter11.example5";
 				PRODUCT_NAME = SimulationTime;
 				WRAPPER_EXTENSION = app;
@@ -360,10 +356,6 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/SimulationTime-Prefix.pch";
 				INFOPLIST_FILE = "Classes/SimulationTime-Info.plist";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"\"$(SRCROOT)/Chipmunk-iPhone\"",
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter11.example5";
 				PRODUCT_NAME = SimulationTime;
 				WRAPPER_EXTENSION = app;

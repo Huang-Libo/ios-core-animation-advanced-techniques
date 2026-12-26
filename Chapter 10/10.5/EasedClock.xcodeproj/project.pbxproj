@@ -133,7 +133,7 @@
 				01F7243816BEBAF400DB1F0E /* Supporting Files */,
 			);
 			name = Classes;
-			path = LayerTest;
+			path = Classes;
 			sourceTree = "<group>";
 		};
 		01F7243816BEBAF400DB1F0E /* Supporting Files */ = {
