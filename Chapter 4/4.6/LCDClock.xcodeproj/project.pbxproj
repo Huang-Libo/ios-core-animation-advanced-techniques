@@ -24,7 +24,7 @@
 
 /* Begin PBXFileReference section */
 		0194B96C16D4143F004671FE /* Digits.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Digits.png; sourceTree = "<group>"; };
-		0194B96E16D43FC9004671FE /* LCDClock-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist; name = "LCDClock-Info.plist"; path = "Classes/LCDClock-Info.plist"; sourceTree = "<group>"; };
+		0194B96E16D43FC9004671FE /* LCDClock-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist; name = "LCDClock-Info.plist"; path = "Classes/LCDClock-Info.plist"; sourceTree = SOURCE_ROOT; };
 		0194B96F16D43FC9004671FE /* LCDClock-Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "LCDClock-Prefix.pch"; path = "Classes/LCDClock-Prefix.pch"; sourceTree = SOURCE_ROOT; };
 		01DFB6A216CC4C5D006A7A9F /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = Classes/AppDelegate.h; sourceTree = SOURCE_ROOT; };
 		01DFB6A316CC4C5D006A7A9F /* AppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = AppDelegate.m; path = Classes/AppDelegate.m; sourceTree = SOURCE_ROOT; };

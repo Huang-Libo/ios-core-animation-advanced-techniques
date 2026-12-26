@@ -14,6 +14,7 @@
 - 修正共享 Scheme：重命名与 target 不一致的 Scheme 并修正 `BuildableName`（`3.3`–`3.5`、`4.7`、`6.16`、`14.7`、`14.8`），为缺失共享 Scheme 的 `8.12` 和 `13.2` 补齐 Scheme；移除 `8.12` 遗留的 `-Wall` 链接参数。
 - 共迁移 102 个 XIB：`Chapter 1/1.1/Classes/ViewController.xib` 由用户根据 Xcode 提示手动从旧版 Interface Builder 归档格式转换为现代 XIB 文档格式（version 3.0，Xcode 8+ 格式），这是模型最初遗漏的问题；模型随后主动使用 Xcode 27.3 的 `ibtool --upgrade` 迁移了 Chapter 2–15 的全部 101 个 XIB（包括 `8.12` 的两个子控制器 XIB 及 `6.1`–`6.16` 的自定义 XIB）。所有 102 个 XIB 均已移除旧版 `variant="6xAndEarlier"` 画布标记和旧模拟屏幕尺寸，统一使用与各应用方向匹配的现代 `retina6_12` 设备画布，并同步更新根视图及子视图 frame（39 个 Auto Layout XIB 按约束求解，62 个按 autoresizing 规则迁移，`11.4`、`11.5` 使用横屏画布）；原有视图层级、颜色、outlet、action 和 Auto Layout 约束均保留，全部可编译为 NIB，并在编译和模拟器运行验证中确认显示正常。
 - 修正 `3.1`、`3.2`、`4.6`、`8.4`、`10.5` 工程中 `Classes` 分组错误指向不存在的 `LayerTest` 目录的问题，统一改为实际的 `Classes` 路径，消除 Xcode 中的红色目录显示。
+- 修正 `4.6 LCDClock` 中 `LCDClock-Info.plist` 的文件引用：将 `sourceTree` 从 `<group>` 改为 `SOURCE_ROOT`，避免解析为不存在的 `Classes/Classes/LCDClock-Info.plist` 并在 Xcode 中显示为红色文件。
 - 所有 iOS 工程继续启用 `GCC_TREAT_WARNINGS_AS_ERRORS = YES`，通过修复源码和配置消除诊断，而不是全局关闭警告。
 
 #### 专项修复
@@ -43,7 +44,7 @@
 - 101 个 iOS 应用逐个安装并启动到 iPhone 18 Pro（iOS 27.3）模拟器，启动日志无崩溃或未捕获异常，截图后应用进程仍存活，101 张截图逐项检查界面正常；101 个 Bundle ID 全部唯一，构建产物的 `MinimumOSVersion` 均为 `27.3`。
 - `TileCutter` 以 `Chapter 1/1.1/Images/Default-568h@2x.png` 为输入运行退出码为 0，成功生成 15 张非空 JPEG 切片。
 - 全仓库 102/102 个 XIB 均为现代 `version="3.0"` 文档格式和与应用方向匹配的 `retina6_12` 设备画布，无旧版 `<archive>`、`variant="6xAndEarlier"` 或旧模拟屏幕尺寸残留；根视图尺寸与画布一致（393×852 竖屏或 852×393 横屏），39 个 Auto Layout XIB 最大约束残差约 `0.0007`，62 个 autoresizing XIB 及全部根/子视图 frame 已同步迁移；逐个 `ibtool --compile` 无错误或警告，编译和模拟器运行验证确认保留原有界面内容。
-- 静态扫描确认全部 UIKit 生命周期重写均调用对应 `super` 方法、101 个 Bundle ID 唯一、所有 `Classes` 分组路径均存在且 Chapter 11 不再包含失效的 `LIBRARY_SEARCH_PATHS`；`git diff --check` 通过。
+- 工程结构审计确认全部 102 个工程均可被 `xcodebuild -list` 正常打开且只有唯一匹配 Scheme；619 个分组与 2137 个文件引用均解析成功、无缺失本地路径，XIB 引用的图片和自定义类和编译阶段源码均完整；全部 UIKit 生命周期重写均调用对应 `super` 方法、101 个 Bundle ID 唯一、所有 `Classes` 分组路径均存在且 Chapter 11 不再包含失效的 `LIBRARY_SEARCH_PATHS`；`git diff --check` 通过。
 
 #### 涉及工程清单
 
