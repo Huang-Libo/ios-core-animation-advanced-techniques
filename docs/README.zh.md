@@ -1,6 +1,6 @@
 # ios-core-animation-advanced-techniques
 
-[English](README.md)
+[English](../README.md)
 
 ## 本仓库内容
 
@@ -9,6 +9,12 @@
 ## 书籍
 
 [iOS Core Animation: Advanced Techniques](https://www.informit.com/store/ios-core-animation-advanced-techniques-9780133440751)，作者 Nick Lockwood（Addison-Wesley Professional，2013 年出版，ISBN 978-0-13-344075-1）：深入讲解 Apple Core Animation 框架的实战指南，通过示例代码、图示和讲解覆盖图层、绘制、几何、视觉效果、隐式与显式动画、物理模拟及性能调优等内容。
+
+## Core Animation UML 图
+
+![QuartzCore 主要类关系简图](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/Huang-Libo/ios-core-animation-advanced-techniques/main/docs/QuartzCore-Summary.puml&fmt=svg)
+
+PlantUML 源文件：[QuartzCore-Summary.puml](QuartzCore-Summary.puml)
 
 ## 相关资源
 

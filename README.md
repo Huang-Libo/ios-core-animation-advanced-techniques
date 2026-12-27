@@ -1,6 +1,6 @@
 # ios-core-animation-advanced-techniques
 
-[中文](README.zh.md)
+[中文](docs/README.zh.md)
 
 ## About This Repository
 
@@ -9,6 +9,12 @@ This repository contains the sample projects for *iOS Core Animation: Advanced T
 ## Book
 
 [iOS Core Animation: Advanced Techniques](https://www.informit.com/store/ios-core-animation-advanced-techniques-9780133440751) by Nick Lockwood (Addison-Wesley Professional, published 2013, ISBN 978-0-13-344075-1): An in-depth practical guide to Apple's Core Animation framework, covering layers, drawing, geometry, visual effects, implicit and explicit animations, physics, and performance tuning through sample code, diagrams, and explanations.
+
+## Core Animation UML Diagram
+
+![QuartzCore simplified class relationships](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/Huang-Libo/ios-core-animation-advanced-techniques/main/docs/QuartzCore-Summary.puml&fmt=svg)
+
+PlantUML source: [QuartzCore-Summary.puml](docs/QuartzCore-Summary.puml)
 
 ## Related Resources
 
