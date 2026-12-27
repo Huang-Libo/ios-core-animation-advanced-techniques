@@ -93,8 +93,6 @@ class CAAnimationGroup {
 ' ---------------------------------------------------------------------------
 ' Layer relations
 ' ---------------------------------------------------------------------------
-CALayer *-- CALayer : sublayers / superlayer
-CALayer o-- CALayer : mask
 CALayer --> CALayerDelegate : delegate (weak)
 CALayer --> CALayoutManager : layoutManager
 CALayer o-- CAAction : actions

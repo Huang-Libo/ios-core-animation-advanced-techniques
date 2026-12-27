@@ -1,0 +1,193 @@
+@startuml QuartzCore-Layers
+' Focused view: CALayer and its subclasses
+' Source: https://developer.apple.com/documentation/quartzcore
+' Deprecated layer classes (CAEAGLLayer, CAOpenGLLayer) are omitted.
+' Foundation base/protocols are omitted for clarity.
+
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype polyline
+hide empty members
+scale 0.8
+skinparam nodesep 35
+skinparam ranksep 45
+
+title QuartzCore - CALayer Hierarchy (Non-Deprecated API)
+skinparam packageStyle rectangle
+
+package "Supporting Types" {
+interface CALayerDelegate <<protocol>> {
+  +actionForLayer:forKey:
+  +displayLayer:
+  +drawLayer:inContext:
+  +layoutSublayersOfLayer:
+  +layerWillDraw:
+}
+interface CALayoutManager <<protocol>> {
+  +layoutSublayersOfLayer:
+  +preferredSizeOfLayer:
+  +invalidateLayoutOfLayer:
+}
+interface CAAction <<protocol>> {
+  +runActionForKey:object:arguments:
+}
+interface CAMediaTiming <<protocol>> {
+  +beginTime
+  +duration
+  +speed
+  +timeOffset
+  +repeatCount
+  +repeatDuration
+  +autoreverses
+  +fillMode
+}
+class CAConstraint {
+  +attribute
+  +sourceName
+  +sourceAttribute
+  +scale
+  +offset
+}
+class CAConstraintLayoutManager
+class CAAnimation <<QuartzCore>>
+class CAEmitterCell {
+  +emitterCells : [CAEmitterCell]
+  +contents
+  +birthRate
+  +lifetime
+  +velocity
+  +scale
+  +color
+}
+}
+
+class CALayer {
+  +superlayer : CALayer?
+  +sublayers : [CALayer]
+  +mask : CALayer?
+  --
+  +opacity
+  +isHidden
+  --
+  +delegate : CALayerDelegate?
+  +layoutManager : CALayoutManager?
+  --
+  +actions : [String : CAAction]
+  +actionForKey:
+  +addAnimation:forKey:
+  +animationForKey:
+}
+
+
+class CATiledLayer {
+  +tileSize
+  +levelsOfDetail
+  +levelsOfDetailBias
+}
+class CAMetalLayer {
+  +device
+  +pixelFormat
+  +drawableSize
+  +framebufferOnly
+  +presentsWithTransaction
+  +nextDrawable()
+}
+class CAReplicatorLayer {
+  +instanceCount
+  +instanceDelay
+  +instanceTransform
+  +instanceColor
+}
+class CAGradientLayer {
+  +colors
+  +locations
+  +startPoint
+  +endPoint
+  +type
+}
+class CAShapeLayer {
+  +path
+  +fillColor
+  +strokeColor
+  +lineWidth
+  +lineCap
+  +lineJoin
+  +strokeStart
+  +strokeEnd
+}
+class CATextLayer {
+  +string
+  +font
+  +fontSize
+  +foregroundColor
+  +isWrapped
+}
+class CAEmitterLayer {
+  +emitterCells : [CAEmitterCell]
+  +emitterPosition
+  +emitterShape
+  +renderMode
+}
+class CAScrollLayer {
+  +scrollMode
+  +scroll(to:)
+  +scrollRectToVisible()
+}
+class CATransformLayer
+
+
+
+' ---------------------------------------------------------------------------
+' Layout order: most important/common subclasses in the center,
+' less common ones toward the edges (layout-only hidden links)
+' ---------------------------------------------------------------------------
+CATiledLayer -[hidden]right- CAMetalLayer
+CAMetalLayer -[hidden]right- CAReplicatorLayer
+CAReplicatorLayer -[hidden]right- CAGradientLayer
+CAGradientLayer -[hidden]right- CAShapeLayer
+CAShapeLayer -[hidden]right- CATextLayer
+CATextLayer -[hidden]right- CAEmitterLayer
+CAEmitterLayer -[hidden]right- CAScrollLayer
+CAScrollLayer -[hidden]right- CATransformLayer
+
+' ---------------------------------------------------------------------------
+' Inheritance
+' ---------------------------------------------------------------------------
+CALayer <|-- CATiledLayer
+CALayer <|-- CAMetalLayer
+CALayer <|-- CAReplicatorLayer
+CALayer <|-- CAGradientLayer
+CALayer <|-- CAShapeLayer
+CALayer <|-- CATextLayer
+CALayer <|-- CAEmitterLayer
+CALayer <|-- CAScrollLayer
+CALayer <|-- CATransformLayer
+
+' ---------------------------------------------------------------------------
+' Protocol conformance
+' ---------------------------------------------------------------------------
+CAMediaTiming <|.. CALayer
+CAConstraintLayoutManager ..|> CALayoutManager
+
+' ---------------------------------------------------------------------------
+' Layer graph and owned objects
+' ---------------------------------------------------------------------------
+CALayerDelegate "0..1" <-- "0..1" CALayer : delegate (weak)
+CALayoutManager "0..1" <-- "0..1" CALayer : layoutManager
+CAAction "0..*" --o "1" CALayer : actions
+CAAnimation "0..*" --o "1" CALayer : animations
+CAConstraint "0..*" --o "1" CALayer : constraints
+
+' ---------------------------------------------------------------------------
+' Emitter layers
+' ---------------------------------------------------------------------------
+CAEmitterCell "0..*" --o "1" CAEmitterLayer : emitterCells
+CAEmitterCell "0..1" o-- "0..*" CAEmitterCell : sub-emitterCells
+
+legend bottom
+  Source: https://developer.apple.com/documentation/quartzcore
+  Deprecated classes omitted: CAEAGLLayer, CAOpenGLLayer
+  All classes inherit Foundation.NSObject.
+endlegend
+
+@enduml
