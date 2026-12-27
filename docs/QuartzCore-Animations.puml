@@ -43,6 +43,15 @@ class CAMediaTimingFunction {
 class CAValueFunction {
   +name
 }
+class CADisplayLink {
+  +timestamp : CFTimeInterval
+  +duration : CFTimeInterval
+  +targetTimestamp : CFTimeInterval
+  +preferredFrameRateRange : CAFrameRateRange
+  +isPaused
+  +addToRunLoop:forMode:
+  +invalidate
+}
 class CATransaction {
   +{static} begin
   +{static} commit

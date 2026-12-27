@@ -1,0 +1,111 @@
+@startuml QuartzCore-DisplayMetal
+' Focused view: display links, Metal layers/drawables, renderers, remote layers
+' Source: https://developer.apple.com/documentation/quartzcore
+' Deprecated OpenGL/Quartz Composer symbols are omitted.
+' Foundation base/protocols are omitted for clarity.
+
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype polyline
+skinparam packageStyle rectangle
+hide empty members
+scale 0.85
+skinparam nodesep 35
+skinparam ranksep 45
+
+title QuartzCore - Display Links, Metal, Renderers, and Remote Layers
+
+package "Supporting Types" {
+class CALayer <<QuartzCore>>
+}
+
+package "Metal Display & Layers" {
+class CAMetalDisplayLink {
+  +initWithMetalLayer:
+  +delegate : CAMetalDisplayLinkDelegate?
+  +preferredFrameLatency
+  +preferredFrameRateRange : CAFrameRateRange
+  +isPaused
+  +addToRunLoop:forMode:
+  +invalidate
+}
+class "CAMetalDisplayLink.Update" as CAMetalDisplayLinkUpdate {
+  +drawable : CAMetalDrawable?
+  +targetTimestamp : CFTimeInterval
+  +targetPresentationTimestamp : CFTimeInterval
+}
+interface CAMetalDisplayLinkDelegate <<protocol>> {
+  +metalDisplayLink:needsUpdate:
+}
+class CAEDRMetadata
+interface MTLDrawable <<Metal>> #EEEEEE
+interface CAMetalDrawable <<protocol>> {
+  +layer : CAMetalLayer
+  +texture : MTLTexture
+  +present()
+}
+class CAMetalLayer {
+  +device : MTLDevice?
+  +pixelFormat : MTLPixelFormat
+  +drawableSize : CGSize
+  +framebufferOnly
+  +presentsWithTransaction
+  +EDRMetadata : CAEDRMetadata?
+  +allowsNextDrawableTimeout
+  +nextDrawable() : CAMetalDrawable?
+}
+}
+
+package "Renderers & Remote Layers" {
+class CARenderer {
+  +layer : CALayer?
+  +bounds : CGRect
+  +render()
+  +updateBounds()
+}
+class CARemoteLayerClient {
+  +clientId : UInt32
+  +layer : CALayer?
+  +invalidate
+}
+class CARemoteLayerServer {
+  +serverPort : mach_port_t
+  +{static} sharedServer
+}
+}
+
+' ---------------------------------------------------------------------------
+' Inheritance and protocol conformance
+' ---------------------------------------------------------------------------
+CALayer <|-- CAMetalLayer
+MTLDrawable <|.. CAMetalDrawable
+
+' Layout-only hidden constraint: keep Supporting Types above Display Link & Metal
+CALayer -[hidden]-> CAMetalDisplayLink
+
+' ---------------------------------------------------------------------------
+' Display links & Metal
+' ---------------------------------------------------------------------------
+CAMetalDisplayLink "1" --> "1" CAMetalLayer : initWithMetalLayer
+CAMetalDisplayLink "0..1" --> "0..1" CAMetalDisplayLinkDelegate : delegate (weak)
+CAMetalDisplayLink <.. CAMetalDisplayLinkDelegate : metalDisplayLink:needsUpdate:
+CAMetalDisplayLink "1" *-- "0..*" CAMetalDisplayLinkUpdate : updates
+CAMetalDisplayLinkUpdate "0..*" --> "0..1" CAMetalDrawable : drawable
+CAMetalDisplayLinkDelegate ..> CAMetalDisplayLinkUpdate : needsUpdate
+CAEDRMetadata "0..1" --o "1" CAMetalLayer : EDRMetadata
+CAMetalDrawable <.. CAMetalLayer : nextDrawable()
+CAMetalDrawable "0..*" --> "1" CAMetalLayer : layer
+
+' Layout-only hidden constraints: stack renderer package vertically
+CARenderer -[hidden]-> CARemoteLayerServer
+CARemoteLayerServer -[hidden]-> CARemoteLayerClient
+
+' ---------------------------------------------------------------------------
+' Renderers and remote layer display
+' ---------------------------------------------------------------------------
+CALayer "0..1" --o "1" CARenderer : layer
+CALayer "0..1" --o "1" CARemoteLayerClient : layer
+CARemoteLayerServer <.. CARemoteLayerClient : serverPort / clientId
+CALayer <.. CARemoteLayerServer : +layerWithRemoteClientId:
+
+@enduml
