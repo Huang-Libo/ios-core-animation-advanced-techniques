@@ -12,4 +12,6 @@
 
 ## 相关资源
 
+- [Core Animation — Apple Developer Documentation](https://developer.apple.com/documentation/quartzcore)：QuartzCore 与 Core Animation 的官方 API 文档。
+- [Core Animation Programming Guide（归档版）](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreAnimation_guide/Introduction/Introduction.html)：Apple 归档的 Core Animation 概念指南。
 - [iOS-Core-Animation-Advanced-Techniques 中文翻译](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques)：本书的中文翻译版本，按章节整理了图层、动画与性能优化等内容，适合对照阅读。

@@ -12,4 +12,6 @@ This repository contains the sample projects for *iOS Core Animation: Advanced T
 
 ## Related Resources
 
+- [Core Animation — Apple Developer Documentation](https://developer.apple.com/documentation/quartzcore): Official API reference for QuartzCore and Core Animation.
+- [Core Animation Programming Guide (Archived)](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreAnimation_guide/Introduction/Introduction.html): Apple's archived conceptual guide to Core Animation.
 - [iOS Core Animation: Advanced Techniques — Chinese Translation](https://github.com/qunten/iOS-Core-Animation-Advanced-Techniques): A Chinese translation of the book, organized by chapter and covering layers, animations, performance optimization, and related topics; suitable for side-by-side reading.
