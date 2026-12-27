@@ -112,11 +112,4 @@ CAAnimationDelegate ..> CAAnimation : callbacks
 CAAnimation <|-- CAAnimationGroup
 CAAnimationGroup *-- CAAnimation : animations
 
-legend bottom
-  Source: https://developer.apple.com/documentation/quartzcore
-  Simplified view: CALayer subclasses and leaf subclasses are omitted.
-  Details: QuartzCore-Layers.puml, QuartzCore-Animations.puml,
-           QuartzCore-DisplayMetal.puml, QuartzCore.puml
-endlegend
-
 @enduml

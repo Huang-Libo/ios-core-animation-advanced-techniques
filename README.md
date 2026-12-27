@@ -22,6 +22,13 @@ PlantUML source: [QuartzCore-Summary.puml](docs/QuartzCore-Summary.puml)
 
 PlantUML source: [QuartzCore-Layers.puml](docs/QuartzCore-Layers.puml)
 
+### Diagram Notes
+
+- All diagrams are based on [Core Animation — Apple Developer Documentation](https://developer.apple.com/documentation/quartzcore).
+- Deprecated symbols are omitted, along with Foundation's `NSObject` and generic Foundation protocols (`NSCoding`, `NSCopying`, `NSSecureCoding`, etc.).
+- `QuartzCore-Summary.puml` is a simplified overview that omits leaf subclasses; see the other diagrams for details.
+- In `QuartzCore-Animations.puml`, `CATransaction` and `CACurrentMediaTime()` are intentionally standalone utilities with no object relationships.
+
 ## Related Resources
 
 - [Core Animation — Apple Developer Documentation](https://developer.apple.com/documentation/quartzcore): Official API reference for QuartzCore and Core Animation.

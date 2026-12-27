@@ -184,10 +184,4 @@ CAConstraint "0..*" --o "1" CALayer : constraints
 CAEmitterCell "0..*" --o "1" CAEmitterLayer : emitterCells
 CAEmitterCell "0..1" o-- "0..*" CAEmitterCell : sub-emitterCells
 
-legend bottom
-  Source: https://developer.apple.com/documentation/quartzcore
-  Deprecated classes omitted: CAEAGLLayer, CAOpenGLLayer
-  All classes inherit Foundation.NSObject.
-endlegend
-
 @enduml

@@ -22,6 +22,13 @@ PlantUML 源文件：[QuartzCore-Summary.puml](QuartzCore-Summary.puml)
 
 PlantUML 源文件：[QuartzCore-Layers.puml](QuartzCore-Layers.puml)
 
+### 图表说明
+
+- 所有图表均依据 [Core Animation — Apple Developer Documentation](https://developer.apple.com/documentation/quartzcore) 整理。
+- 所有图均省略 Deprecated 符号，以及 Foundation 的 `NSObject` 和通用基础协议（`NSCoding`、`NSCopying`、`NSSecureCoding` 等）。
+- `QuartzCore-Summary.puml` 为简略总览，省略叶子子类；详情见其他图表。
+- `QuartzCore-Animations.puml` 中的 `CATransaction` 和 `CACurrentMediaTime()` 是没有对象关联的独立工具。
+
 ## 相关资源
 
 - [Core Animation — Apple Developer Documentation](https://developer.apple.com/documentation/quartzcore)：QuartzCore 与 Core Animation 的官方 API 文档。

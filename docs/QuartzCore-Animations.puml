@@ -1,0 +1,134 @@
+@startuml QuartzCore-Animations
+' Focused view: CAAnimation hierarchy, delegates, timing functions, transactions
+' Source: https://developer.apple.com/documentation/quartzcore
+' Foundation base/protocols are omitted for clarity.
+
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype polyline
+skinparam packageStyle rectangle
+hide empty members
+scale 0.85
+skinparam nodesep 35
+skinparam ranksep 45
+
+title QuartzCore - CAAnimation Hierarchy and Timing (Non-Deprecated API)
+
+package "Supporting Types" {
+class CALayer <<QuartzCore>> {
+  +addAnimation:forKey:
+  +animationForKey:
+}
+interface CAAction <<protocol>> {
+  +runActionForKey:object:arguments:
+}
+interface CAMediaTiming <<protocol>> {
+  +beginTime
+  +duration
+  +speed
+  +timeOffset
+  +repeatCount
+  +repeatDuration
+  +autoreverses
+  +fillMode
+}
+interface CAAnimationDelegate <<protocol>> {
+  +animationDidStart:
+  +animationDidStop:finished:
+}
+class CAMediaTimingFunction {
+  +{static} functionWithName:
+  +{static} functionWithControlPoints::::
+}
+class CAValueFunction {
+  +name
+}
+class CATransaction {
+  +{static} begin
+  +{static} commit
+  +{static} setAnimationDuration:
+  +{static} setAnimationTimingFunction:
+  +{static} setDisableActions:
+  +{static} setCompletionBlock:
+}
+class "CACurrentMediaTime()" as CACurrentMediaTime <<function>> {
+  +{static} CACurrentMediaTime() : CFTimeInterval
+}
+}
+
+class CAAnimation {
+  +timingFunction : CAMediaTimingFunction?
+  +delegate : CAAnimationDelegate?
+  +isRemovedOnCompletion
+  +preferredFrameRateRange : CAFrameRateRange
+}
+package "CAAnimation Subclasses" {
+class CAPropertyAnimation {
+  +keyPath
+  +isAdditive
+  +isCumulative
+  +valueFunction : CAValueFunction?
+}
+class CABasicAnimation {
+  +fromValue
+  +toValue
+  +byValue
+}
+class CAKeyframeAnimation {
+  +values
+  +path
+  +keyTimes
+  +timingFunctions : [CAMediaTimingFunction]
+  +calculationMode
+}
+class CASpringAnimation {
+  +mass
+  +stiffness
+  +damping
+  +initialVelocity
+  +allowsOverdamping
+  +settlingDuration
+}
+class CATransition {
+  +type
+  +subtype
+  +startProgress
+  +endProgress
+}
+class CAAnimationGroup {
+  +animations : [CAAnimation]
+}
+}
+
+' ---------------------------------------------------------------------------
+' Inheritance
+' ---------------------------------------------------------------------------
+CAAnimation <|-- CAPropertyAnimation
+CAAnimation <|-- CATransition
+CAAnimation <|-- CAAnimationGroup
+CAPropertyAnimation <|-- CABasicAnimation
+CAPropertyAnimation <|-- CAKeyframeAnimation
+CABasicAnimation <|-- CASpringAnimation
+
+' ---------------------------------------------------------------------------
+' Protocol conformance
+' ---------------------------------------------------------------------------
+CALayer ..|> CAMediaTiming
+CAMediaTiming <|.. CAAnimation
+CAAction <|.. CAAnimation
+
+' ---------------------------------------------------------------------------
+' Ownership and callback relationships
+' ---------------------------------------------------------------------------
+CALayer "1" o-- "0..*" CAAnimation : animations
+CAAnimationDelegate "0..1" <-- "0..1" CAAnimation : delegate
+CAMediaTimingFunction "0..1" <-- "0..1" CAAnimation : timingFunction
+CAAnimation "0..*" --o "1" CAAnimationGroup : animations
+CAAnimationDelegate ..> CAAnimation : animationDidStart / animationDidStop
+
+' Layout-only hidden constraints: row order of subclasses (most common near center)
+CAAnimationGroup -[hidden]right- CAPropertyAnimation
+CAPropertyAnimation -[hidden]right- CATransition
+CABasicAnimation -[hidden]right- CAKeyframeAnimation
+
+@enduml
