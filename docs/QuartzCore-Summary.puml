@@ -2,7 +2,7 @@
 ' Simplified overview: main QuartzCore classes and their relationships.
 ' CALayer subclasses, leaf classes, and full member lists live in:
 '   QuartzCore-Layers.puml, QuartzCore-Animations.puml,
-'   QuartzCore-DisplayMetal.puml (full overview: QuartzCore.puml)
+'   QuartzCore-DisplayMetal.puml
 ' Source: https://developer.apple.com/documentation/quartzcore
 ' Deprecated symbols are omitted.
 
