@@ -1,0 +1,124 @@
+@startuml QuartzCore-Summary
+' Simplified overview: main QuartzCore classes and their relationships.
+' CALayer subclasses, leaf classes, and full member lists live in:
+'   QuartzCore-Layers.puml, QuartzCore-Animations.puml,
+'   QuartzCore-DisplayMetal.puml (full overview: QuartzCore.puml)
+' Source: https://developer.apple.com/documentation/quartzcore
+' Deprecated symbols are omitted.
+
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype polyline
+hide empty members
+scale 0.85
+skinparam nodesep 45
+skinparam ranksep 55
+
+title QuartzCore (Core Animation) - Simplified Main Relationships
+
+class CALayer {
+  +superlayer : CALayer?
+  +sublayers : [CALayer]
+  +mask : CALayer?
+  --
+  +delegate : CALayerDelegate?
+  +layoutManager : CALayoutManager?
+  +constraints : [CAConstraint]
+  --
+  +actions : [String : CAAction]
+  +actionForKey:
+  +addAnimation:forKey:
+  +animationForKey:
+  +removeAllAnimations
+  --
+  +setNeedsLayout
+  +layoutIfNeeded
+  --
+  +presentationLayer
+}
+interface CALayerDelegate <<protocol>> {
+  +actionForLayer:forKey:
+  +displayLayer:
+  +drawLayer:inContext:
+  +layoutSublayersOfLayer:
+}
+interface CALayoutManager <<protocol>> {
+  +layoutSublayersOfLayer:
+  +preferredSizeOfLayer:
+  +invalidateLayoutOfLayer:
+}
+class CAConstraint {
+  +attribute
+  +sourceName
+  +sourceAttribute
+  +scale
+  +offset
+  +{static} constraintWithAttribute:relativeTo:attribute:scale:offset:
+}
+class CAConstraintLayoutManager {
+  +{static} layoutManager
+}
+interface CAAction <<protocol>> {
+  +runActionForKey:object:arguments:
+}
+interface CAMediaTiming <<protocol>> {
+  +beginTime
+  +duration
+  +speed
+  +timeOffset
+  +repeatCount
+  +repeatDuration
+  +autoreverses
+  +fillMode
+}
+
+class CAAnimation {
+  +timingFunction : CAMediaTimingFunction?
+  +delegate : CAAnimationDelegate?
+  +{static} animation
+  +{static} defaultValueForKey:
+}
+interface CAAnimationDelegate <<protocol>> {
+  +animationDidStart:
+  +animationDidStop:finished:
+}
+class CAMediaTimingFunction {
+  +{static} functionWithName:
+  +{static} functionWithControlPoints::::
+}
+class CAAnimationGroup {
+  +animations : [CAAnimation]
+}
+
+' ---------------------------------------------------------------------------
+' Layer relations
+' ---------------------------------------------------------------------------
+CALayer *-- CALayer : sublayers / superlayer
+CALayer o-- CALayer : mask
+CALayer --> CALayerDelegate : delegate (weak)
+CALayer --> CALayoutManager : layoutManager
+CALayer o-- CAAction : actions
+CALayer o-- CAConstraint : constraints
+CALayer ..|> CAMediaTiming
+CAConstraintLayoutManager ..|> CALayoutManager
+
+' ---------------------------------------------------------------------------
+' Animation relations
+' ---------------------------------------------------------------------------
+CALayer o-- CAAnimation : animations
+CAAnimation ..|> CAMediaTiming
+CAAnimation ..|> CAAction
+CAAnimation --> CAAnimationDelegate : delegate
+CAAnimation --> CAMediaTimingFunction : timingFunction
+CAAnimationDelegate ..> CAAnimation : callbacks
+CAAnimation <|-- CAAnimationGroup
+CAAnimationGroup *-- CAAnimation : animations
+
+legend bottom
+  Source: https://developer.apple.com/documentation/quartzcore
+  Simplified view: CALayer subclasses and leaf subclasses are omitted.
+  Details: QuartzCore-Layers.puml, QuartzCore-Animations.puml,
+           QuartzCore-DisplayMetal.puml, QuartzCore.puml
+endlegend
+
+@enduml
