@@ -16,6 +16,12 @@
 
 PlantUML 源文件：[QuartzCore-Summary.puml](QuartzCore-Summary.puml)
 
+### CALayer 继承体系
+
+![QuartzCore CALayer 继承体系](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/Huang-Libo/ios-core-animation-advanced-techniques/main/docs/QuartzCore-Layers.puml&fmt=svg)
+
+PlantUML 源文件：[QuartzCore-Layers.puml](QuartzCore-Layers.puml)
+
 ## 相关资源
 
 - [Core Animation — Apple Developer Documentation](https://developer.apple.com/documentation/quartzcore)：QuartzCore 与 Core Animation 的官方 API 文档。

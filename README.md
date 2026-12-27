@@ -16,6 +16,12 @@ This repository contains the sample projects for *iOS Core Animation: Advanced T
 
 PlantUML source: [QuartzCore-Summary.puml](docs/QuartzCore-Summary.puml)
 
+### CALayer Hierarchy
+
+![QuartzCore CALayer hierarchy](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/Huang-Libo/ios-core-animation-advanced-techniques/main/docs/QuartzCore-Layers.puml&fmt=svg)
+
+PlantUML source: [QuartzCore-Layers.puml](docs/QuartzCore-Layers.puml)
+
 ## Related Resources
 
 - [Core Animation — Apple Developer Documentation](https://developer.apple.com/documentation/quartzcore): Official API reference for QuartzCore and Core Animation.
