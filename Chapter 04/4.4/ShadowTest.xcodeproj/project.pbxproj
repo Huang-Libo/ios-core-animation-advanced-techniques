@@ -12,9 +12,6 @@
 		01DFB6C616CC4CDE006A7A9F /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DFB6BD16CC4CDE006A7A9F /* main.m */; };
 		01DFB6C716CC4CDE006A7A9F /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DFB6BF16CC4CDE006A7A9F /* ViewController.m */; };
 		01DFB6C816CC4CDE006A7A9F /* ViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6C016CC4CDE006A7A9F /* ViewController.xib */; };
-		01DFB6DF16CC4F5D006A7A9F /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6DC16CC4F5D006A7A9F /* Default-568h@2x.png */; };
-		01DFB6E016CC4F5D006A7A9F /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6DD16CC4F5D006A7A9F /* Default.png */; };
-		01DFB6E116CC4F5D006A7A9F /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6DE16CC4F5D006A7A9F /* Default@2x.png */; };
 		01EE6FE316D168FE002DB2CD /* Cone.png in Resources */ = {isa = PBXBuildFile; fileRef = 01EE6FE116D168FE002DB2CD /* Cone.png */; };
 		01EE6FE416D168FE002DB2CD /* Cone@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01EE6FE216D168FE002DB2CD /* Cone@2x.png */; };
 		01F7243216BEBAF400DB1F0E /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01F7243116BEBAF400DB1F0E /* UIKit.framework */; };
@@ -34,9 +31,6 @@
 		01DFB6BE16CC4CDE006A7A9F /* ViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
 		01DFB6BF16CC4CDE006A7A9F /* ViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
 		01DFB6C016CC4CDE006A7A9F /* ViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = ViewController.xib; sourceTree = "<group>"; };
-		01DFB6DC16CC4F5D006A7A9F /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
-		01DFB6DD16CC4F5D006A7A9F /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
-		01DFB6DE16CC4F5D006A7A9F /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
 		01EE6FE116D168FE002DB2CD /* Cone.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Cone.png; sourceTree = "<group>"; };
 		01EE6FE216D168FE002DB2CD /* Cone@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Cone@2x.png"; sourceTree = "<group>"; };
 		01F7242E16BEBAF400DB1F0E /* ShadowTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShadowTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -91,9 +85,6 @@
 			children = (
 				01EE6FE116D168FE002DB2CD /* Cone.png */,
 				01EE6FE216D168FE002DB2CD /* Cone@2x.png */,
-				01DFB6DC16CC4F5D006A7A9F /* Default-568h@2x.png */,
-				01DFB6DD16CC4F5D006A7A9F /* Default.png */,
-				01DFB6DE16CC4F5D006A7A9F /* Default@2x.png */,
 			);
 			path = Images;
 			sourceTree = "<group>";
@@ -179,9 +170,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				01DFB6C816CC4CDE006A7A9F /* ViewController.xib in Resources */,
-				01DFB6DF16CC4F5D006A7A9F /* Default-568h@2x.png in Resources */,
-				01DFB6E016CC4F5D006A7A9F /* Default.png in Resources */,
-				01DFB6E116CC4F5D006A7A9F /* Default@2x.png in Resources */,
 				01EE6FE316D168FE002DB2CD /* Cone.png in Resources */,
 				01EE6FE416D168FE002DB2CD /* Cone@2x.png in Resources */,
 			);

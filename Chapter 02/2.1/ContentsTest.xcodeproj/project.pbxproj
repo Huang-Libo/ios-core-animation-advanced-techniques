@@ -14,9 +14,6 @@
 		01DFB6C816CC4CDE006A7A9F /* ViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6C016CC4CDE006A7A9F /* ViewController.xib */; };
 		01DFB6CD16CC4DF4006A7A9F /* Snowman.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6CB16CC4DF4006A7A9F /* Snowman.png */; };
 		01DFB6CE16CC4DF4006A7A9F /* Snowman@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6CC16CC4DF4006A7A9F /* Snowman@2x.png */; };
-		01DFB6D816CC4F2E006A7A9F /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6D516CC4F2E006A7A9F /* Default-568h@2x.png */; };
-		01DFB6D916CC4F2E006A7A9F /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6D616CC4F2E006A7A9F /* Default.png */; };
-		01DFB6DA16CC4F2E006A7A9F /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6D716CC4F2E006A7A9F /* Default@2x.png */; };
 		01F7243216BEBAF400DB1F0E /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01F7243116BEBAF400DB1F0E /* UIKit.framework */; };
 		01F7243416BEBAF400DB1F0E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01F7243316BEBAF400DB1F0E /* Foundation.framework */; };
 		01F7243616BEBAF400DB1F0E /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01F7243516BEBAF400DB1F0E /* CoreGraphics.framework */; };
@@ -36,9 +33,6 @@
 		01DFB6C016CC4CDE006A7A9F /* ViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = ViewController.xib; sourceTree = "<group>"; };
 		01DFB6CB16CC4DF4006A7A9F /* Snowman.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Snowman.png; sourceTree = "<group>"; };
 		01DFB6CC16CC4DF4006A7A9F /* Snowman@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Snowman@2x.png"; sourceTree = "<group>"; };
-		01DFB6D516CC4F2E006A7A9F /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
-		01DFB6D616CC4F2E006A7A9F /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
-		01DFB6D716CC4F2E006A7A9F /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
 		01F7242E16BEBAF400DB1F0E /* ContentsTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ContentsTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		01F7243116BEBAF400DB1F0E /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		01F7243316BEBAF400DB1F0E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -91,9 +85,6 @@
 			children = (
 				01DFB6CB16CC4DF4006A7A9F /* Snowman.png */,
 				01DFB6CC16CC4DF4006A7A9F /* Snowman@2x.png */,
-				01DFB6D516CC4F2E006A7A9F /* Default-568h@2x.png */,
-				01DFB6D616CC4F2E006A7A9F /* Default.png */,
-				01DFB6D716CC4F2E006A7A9F /* Default@2x.png */,
 			);
 			path = Images;
 			sourceTree = "<group>";
@@ -181,9 +172,6 @@
 				01DFB6C816CC4CDE006A7A9F /* ViewController.xib in Resources */,
 				01DFB6CD16CC4DF4006A7A9F /* Snowman.png in Resources */,
 				01DFB6CE16CC4DF4006A7A9F /* Snowman@2x.png in Resources */,
-				01DFB6D816CC4F2E006A7A9F /* Default-568h@2x.png in Resources */,
-				01DFB6D916CC4F2E006A7A9F /* Default.png in Resources */,
-				01DFB6DA16CC4F2E006A7A9F /* Default@2x.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

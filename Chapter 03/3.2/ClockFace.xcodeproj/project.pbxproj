@@ -12,9 +12,6 @@
 		01DFB6A716CC4C5D006A7A9F /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DFB6A516CC4C5D006A7A9F /* ViewController.m */; };
 		01DFB6A916CC4C71006A7A9F /* ViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6A816CC4C71006A7A9F /* ViewController.xib */; };
 		01DFB6B416CC4C7F006A7A9F /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DFB6AF16CC4C7F006A7A9F /* main.m */; };
-		01DFB6EE16CC5119006A7A9F /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6EB16CC5119006A7A9F /* Default-568h@2x.png */; };
-		01DFB6EF16CC5119006A7A9F /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6EC16CC5119006A7A9F /* Default.png */; };
-		01DFB6F016CC5119006A7A9F /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6ED16CC5119006A7A9F /* Default@2x.png */; };
 		01DFB6F716CC5222006A7A9F /* ClockFace.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6F116CC5222006A7A9F /* ClockFace.png */; };
 		01DFB6F816CC5222006A7A9F /* ClockFace@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6F216CC5222006A7A9F /* ClockFace@2x.png */; };
 		01DFB6F916CC5222006A7A9F /* HourHand.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6F316CC5222006A7A9F /* HourHand.png */; };
@@ -40,9 +37,6 @@
 		01DFB6AA16CC4C7F006A7A9F /* ClockFace-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = "ClockFace-Info.plist"; path = "Classes/ClockFace-Info.plist"; sourceTree = SOURCE_ROOT; };
 		01DFB6AB16CC4C7F006A7A9F /* ClockFace-Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "ClockFace-Prefix.pch"; path = "Classes/ClockFace-Prefix.pch"; sourceTree = SOURCE_ROOT; };
 		01DFB6AF16CC4C7F006A7A9F /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = Classes/main.m; sourceTree = SOURCE_ROOT; };
-		01DFB6EB16CC5119006A7A9F /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
-		01DFB6EC16CC5119006A7A9F /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
-		01DFB6ED16CC5119006A7A9F /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
 		01DFB6F116CC5222006A7A9F /* ClockFace.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ClockFace.png; sourceTree = "<group>"; };
 		01DFB6F216CC5222006A7A9F /* ClockFace@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ClockFace@2x.png"; sourceTree = "<group>"; };
 		01DFB6F316CC5222006A7A9F /* HourHand.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = HourHand.png; sourceTree = "<group>"; };
@@ -84,9 +78,6 @@
 				01DFB6F616CC5222006A7A9F /* MinuteHand@2x.png */,
 				01DFB6FD16CC5A4A006A7A9F /* SecondHand.png */,
 				01DFB6FE16CC5A4A006A7A9F /* SecondHand@2x.png */,
-				01DFB6EB16CC5119006A7A9F /* Default-568h@2x.png */,
-				01DFB6EC16CC5119006A7A9F /* Default.png */,
-				01DFB6ED16CC5119006A7A9F /* Default@2x.png */,
 			);
 			path = Images;
 			sourceTree = "<group>";
@@ -198,9 +189,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				01DFB6A916CC4C71006A7A9F /* ViewController.xib in Resources */,
-				01DFB6EE16CC5119006A7A9F /* Default-568h@2x.png in Resources */,
-				01DFB6EF16CC5119006A7A9F /* Default.png in Resources */,
-				01DFB6F016CC5119006A7A9F /* Default@2x.png in Resources */,
 				01DFB6F716CC5222006A7A9F /* ClockFace.png in Resources */,
 				01DFB6F816CC5222006A7A9F /* ClockFace@2x.png in Resources */,
 				01DFB6F916CC5222006A7A9F /* HourHand.png in Resources */,

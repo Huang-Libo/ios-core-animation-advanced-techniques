@@ -14,9 +14,6 @@
 		0150007C16FFBF8300819AE4 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 0150007B16FFBF8300819AE4 /* AppDelegate.m */; };
 		0150008516FFBF8300819AE4 /* FirstViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 0150008416FFBF8300819AE4 /* FirstViewController.m */; };
 		0150008C16FFBF8300819AE4 /* SecondViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 0150008B16FFBF8300819AE4 /* SecondViewController.m */; };
-		015000A416FFBFFF00819AE4 /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 0150009D16FFBFFF00819AE4 /* Default-568h@2x.png */; };
-		015000A516FFBFFF00819AE4 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 0150009E16FFBFFF00819AE4 /* Default.png */; };
-		015000A616FFBFFF00819AE4 /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 0150009F16FFBFFF00819AE4 /* Default@2x.png */; };
 		015000A716FFBFFF00819AE4 /* first.png in Resources */ = {isa = PBXBuildFile; fileRef = 015000A016FFBFFF00819AE4 /* first.png */; };
 		015000A816FFBFFF00819AE4 /* first@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 015000A116FFBFFF00819AE4 /* first@2x.png */; };
 		015000A916FFBFFF00819AE4 /* second.png in Resources */ = {isa = PBXBuildFile; fileRef = 015000A216FFBFFF00819AE4 /* second.png */; };
@@ -41,9 +38,6 @@
 		0150008416FFBF8300819AE4 /* FirstViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FirstViewController.m; sourceTree = "<group>"; };
 		0150008A16FFBF8300819AE4 /* SecondViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SecondViewController.h; sourceTree = "<group>"; };
 		0150008B16FFBF8300819AE4 /* SecondViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SecondViewController.m; sourceTree = "<group>"; };
-		0150009D16FFBFFF00819AE4 /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
-		0150009E16FFBFFF00819AE4 /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
-		0150009F16FFBFFF00819AE4 /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
 		015000A016FFBFFF00819AE4 /* first.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = first.png; sourceTree = "<group>"; };
 		015000A116FFBFFF00819AE4 /* first@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "first@2x.png"; sourceTree = "<group>"; };
 		015000A216FFBFFF00819AE4 /* second.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = second.png; sourceTree = "<group>"; };
@@ -130,9 +124,6 @@
 		0150009C16FFBFFF00819AE4 /* Images */ = {
 			isa = PBXGroup;
 			children = (
-				0150009D16FFBFFF00819AE4 /* Default-568h@2x.png */,
-				0150009E16FFBFFF00819AE4 /* Default.png */,
-				0150009F16FFBFFF00819AE4 /* Default@2x.png */,
 				015000A016FFBFFF00819AE4 /* first.png */,
 				015000A116FFBFFF00819AE4 /* first@2x.png */,
 				015000A216FFBFFF00819AE4 /* second.png */,
@@ -192,9 +183,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				015000A416FFBFFF00819AE4 /* Default-568h@2x.png in Resources */,
-				015000A516FFBFFF00819AE4 /* Default.png in Resources */,
-				015000A616FFBFFF00819AE4 /* Default@2x.png in Resources */,
 				015000A716FFBFFF00819AE4 /* first.png in Resources */,
 				015000A816FFBFFF00819AE4 /* first@2x.png in Resources */,
 				015000A916FFBFFF00819AE4 /* second.png in Resources */,

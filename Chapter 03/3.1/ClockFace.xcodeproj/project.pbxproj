@@ -8,13 +8,9 @@
 
 /* Begin PBXBuildFile section */
 		01DFB6A616CC4C5D006A7A9F /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DFB6A316CC4C5D006A7A9F /* AppDelegate.m */; };
-		A1B2C3D42C00000100000003 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42C00000100000002 /* SceneDelegate.m */; };
 		01DFB6A716CC4C5D006A7A9F /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DFB6A516CC4C5D006A7A9F /* ViewController.m */; };
 		01DFB6A916CC4C71006A7A9F /* ViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6A816CC4C71006A7A9F /* ViewController.xib */; };
 		01DFB6B416CC4C7F006A7A9F /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 01DFB6AF16CC4C7F006A7A9F /* main.m */; };
-		01DFB6EE16CC5119006A7A9F /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6EB16CC5119006A7A9F /* Default-568h@2x.png */; };
-		01DFB6EF16CC5119006A7A9F /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6EC16CC5119006A7A9F /* Default.png */; };
-		01DFB6F016CC5119006A7A9F /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6ED16CC5119006A7A9F /* Default@2x.png */; };
 		01DFB6F716CC5222006A7A9F /* ClockFace.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6F116CC5222006A7A9F /* ClockFace.png */; };
 		01DFB6F816CC5222006A7A9F /* ClockFace@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6F216CC5222006A7A9F /* ClockFace@2x.png */; };
 		01DFB6FB16CC5222006A7A9F /* MinuteHand.png in Resources */ = {isa = PBXBuildFile; fileRef = 01DFB6F516CC5222006A7A9F /* MinuteHand.png */; };
@@ -27,22 +23,18 @@
 		01F7243416BEBAF400DB1F0E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01F7243316BEBAF400DB1F0E /* Foundation.framework */; };
 		01F7243616BEBAF400DB1F0E /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01F7243516BEBAF400DB1F0E /* CoreGraphics.framework */; };
 		01F7245516BEBB6000DB1F0E /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01F7245416BEBB6000DB1F0E /* QuartzCore.framework */; };
+		A1B2C3D42C00000100000003 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42C00000100000002 /* SceneDelegate.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		01DFB6A216CC4C5D006A7A9F /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = Classes/AppDelegate.h; sourceTree = SOURCE_ROOT; };
 		01DFB6A316CC4C5D006A7A9F /* AppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = AppDelegate.m; path = Classes/AppDelegate.m; sourceTree = SOURCE_ROOT; };
-		A1B2C3D42C00000100000001 /* SceneDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = SceneDelegate.h; path = Classes/SceneDelegate.h; sourceTree = SOURCE_ROOT; };
-		A1B2C3D42C00000100000002 /* SceneDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = SceneDelegate.m; path = Classes/SceneDelegate.m; sourceTree = SOURCE_ROOT; };
 		01DFB6A416CC4C5D006A7A9F /* ViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ViewController.h; path = Classes/ViewController.h; sourceTree = SOURCE_ROOT; };
 		01DFB6A516CC4C5D006A7A9F /* ViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = ViewController.m; path = Classes/ViewController.m; sourceTree = SOURCE_ROOT; };
 		01DFB6A816CC4C71006A7A9F /* ViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; name = ViewController.xib; path = Classes/ViewController.xib; sourceTree = SOURCE_ROOT; };
 		01DFB6AA16CC4C7F006A7A9F /* ClockFace-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = "ClockFace-Info.plist"; path = "Classes/ClockFace-Info.plist"; sourceTree = SOURCE_ROOT; };
 		01DFB6AB16CC4C7F006A7A9F /* ClockFace-Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "ClockFace-Prefix.pch"; path = "Classes/ClockFace-Prefix.pch"; sourceTree = SOURCE_ROOT; };
 		01DFB6AF16CC4C7F006A7A9F /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = Classes/main.m; sourceTree = SOURCE_ROOT; };
-		01DFB6EB16CC5119006A7A9F /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
-		01DFB6EC16CC5119006A7A9F /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
-		01DFB6ED16CC5119006A7A9F /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
 		01DFB6F116CC5222006A7A9F /* ClockFace.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ClockFace.png; sourceTree = "<group>"; };
 		01DFB6F216CC5222006A7A9F /* ClockFace@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ClockFace@2x.png"; sourceTree = "<group>"; };
 		01DFB6F516CC5222006A7A9F /* MinuteHand.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MinuteHand.png; sourceTree = "<group>"; };
@@ -56,6 +48,8 @@
 		01F7243316BEBAF400DB1F0E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		01F7243516BEBAF400DB1F0E /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
 		01F7245416BEBB6000DB1F0E /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		A1B2C3D42C00000100000001 /* SceneDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = SceneDelegate.h; path = Classes/SceneDelegate.h; sourceTree = SOURCE_ROOT; };
+		A1B2C3D42C00000100000002 /* SceneDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = SceneDelegate.m; path = Classes/SceneDelegate.m; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -84,9 +78,6 @@
 				01DFB6F616CC5222006A7A9F /* MinuteHand@2x.png */,
 				01DFB6FD16CC5A4A006A7A9F /* SecondHand.png */,
 				01DFB6FE16CC5A4A006A7A9F /* SecondHand@2x.png */,
-				01DFB6EB16CC5119006A7A9F /* Default-568h@2x.png */,
-				01DFB6EC16CC5119006A7A9F /* Default.png */,
-				01DFB6ED16CC5119006A7A9F /* Default@2x.png */,
 			);
 			path = Images;
 			sourceTree = "<group>";
@@ -132,7 +123,6 @@
 				01DFB6A816CC4C71006A7A9F /* ViewController.xib */,
 				01F7243816BEBAF400DB1F0E /* Supporting Files */,
 			);
-			name = Classes;
 			path = Classes;
 			sourceTree = "<group>";
 		};
@@ -180,6 +170,7 @@
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 			);
 			mainGroup = 01F7242516BEBAF400DB1F0E;
@@ -198,9 +189,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				01DFB6A916CC4C71006A7A9F /* ViewController.xib in Resources */,
-				01DFB6EE16CC5119006A7A9F /* Default-568h@2x.png in Resources */,
-				01DFB6EF16CC5119006A7A9F /* Default.png in Resources */,
-				01DFB6F016CC5119006A7A9F /* Default@2x.png in Resources */,
 				01DFB6F716CC5222006A7A9F /* ClockFace.png in Resources */,
 				01DFB6F816CC5222006A7A9F /* ClockFace@2x.png in Resources */,
 				01DFB6FB16CC5222006A7A9F /* MinuteHand.png in Resources */,
@@ -295,7 +283,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ClockFace-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ClockFace-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter3.example1";
+				PRODUCT_BUNDLE_IDENTIFIER = com.charcoaldesign.chapter3.example1;
 				PRODUCT_NAME = ClockFace;
 				WRAPPER_EXTENSION = app;
 			};
@@ -307,7 +295,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Classes/ClockFace-Prefix.pch";
 				INFOPLIST_FILE = "Classes/ClockFace-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.charcoaldesign.chapter3.example1";
+				PRODUCT_BUNDLE_IDENTIFIER = com.charcoaldesign.chapter3.example1;
 				PRODUCT_NAME = ClockFace;
 				WRAPPER_EXTENSION = app;
 			};
