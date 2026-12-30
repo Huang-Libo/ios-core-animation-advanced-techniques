@@ -22,8 +22,8 @@ class CALayer {
   +mask : CALayer?
   --
   +delegate : CALayerDelegate?
-  +layoutManager : CALayoutManager?
-  +constraints : [CAConstraint]
+  +<back:#D3D3D3><color:#555555>layoutManager : CALayoutManager? «macOS only»</color></back>
+  +<back:#D3D3D3><color:#555555>constraints : [CAConstraint] «macOS only»</color></back>
   --
   +actions : [String : CAAction]
   +actionForKey:
@@ -42,12 +42,12 @@ interface CALayerDelegate <<protocol>> {
   +drawLayer:inContext:
   +layoutSublayersOfLayer:
 }
-interface CALayoutManager <<protocol>> {
+interface CALayoutManager <<protocol>> <<macOS only>> #D3D3D3 {
   +layoutSublayersOfLayer:
   +preferredSizeOfLayer:
   +invalidateLayoutOfLayer:
 }
-class CAConstraint {
+class CAConstraint <<macOS only>> #D3D3D3 {
   +attribute
   +sourceName
   +sourceAttribute
@@ -55,7 +55,7 @@ class CAConstraint {
   +offset
   +{static} constraintWithAttribute:relativeTo:attribute:scale:offset:
 }
-class CAConstraintLayoutManager {
+class CAConstraintLayoutManager <<macOS only>> #D3D3D3 {
   +{static} layoutManager
 }
 interface CAAction <<protocol>> {
@@ -111,5 +111,9 @@ CAAnimation --> CAMediaTimingFunction : timingFunction
 CAAnimationDelegate ..> CAAnimation : callbacks
 CAAnimation <|-- CAAnimationGroup
 CAAnimationGroup *-- CAAnimation : animations
+
+legend bottom
+  Gray fill / «macOS only»: available on macOS only, unavailable on iOS.
+endlegend
 
 @enduml

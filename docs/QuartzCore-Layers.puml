@@ -23,7 +23,7 @@ interface CALayerDelegate <<protocol>> {
   +layoutSublayersOfLayer:
   +layerWillDraw:
 }
-interface CALayoutManager <<protocol>> {
+interface CALayoutManager <<protocol>> <<macOS only>> #D3D3D3 {
   +layoutSublayersOfLayer:
   +preferredSizeOfLayer:
   +invalidateLayoutOfLayer:
@@ -41,14 +41,14 @@ interface CAMediaTiming <<protocol>> {
   +autoreverses
   +fillMode
 }
-class CAConstraint {
+class CAConstraint <<macOS only>> #D3D3D3 {
   +attribute
   +sourceName
   +sourceAttribute
   +scale
   +offset
 }
-class CAConstraintLayoutManager
+class CAConstraintLayoutManager <<macOS only>> #D3D3D3
 class CAAnimation <<QuartzCore>>
 class CAEmitterCell {
   +emitterCells : [CAEmitterCell]
@@ -70,7 +70,7 @@ class CALayer {
   +isHidden
   --
   +delegate : CALayerDelegate?
-  +layoutManager : CALayoutManager?
+  +<back:#D3D3D3><color:#555555>layoutManager : CALayoutManager? «macOS only»</color></back>
   --
   +actions : [String : CAAction]
   +actionForKey:
@@ -183,5 +183,9 @@ CAConstraint "0..*" --o "1" CALayer : constraints
 ' ---------------------------------------------------------------------------
 CAEmitterCell "0..*" --o "1" CAEmitterLayer : emitterCells
 CAEmitterCell "0..1" o-- "0..*" CAEmitterCell : sub-emitterCells
+
+legend bottom
+  Gray fill / «macOS only»: available on macOS only, unavailable on iOS.
+endlegend
 
 @enduml

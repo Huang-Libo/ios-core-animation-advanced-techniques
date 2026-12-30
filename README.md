@@ -42,6 +42,7 @@ PlantUML source: [QuartzCore-DisplayMetal.puml](docs/QuartzCore-DisplayMetal.pum
 - Deprecated symbols are omitted, along with Foundation's `NSObject` and generic Foundation protocols (`NSCoding`, `NSCopying`, `NSSecureCoding`, etc.).
 - `QuartzCore-Summary.puml` is a simplified overview that omits leaf subclasses; see `QuartzCore-Layers.puml`, `QuartzCore-Animations.puml`, and `QuartzCore-DisplayMetal.puml` for details.
 - In `QuartzCore-Animations.puml`, `CATransaction`, `CACurrentMediaTime()`, and `CADisplayLink` are intentionally standalone utilities with no object relationships.
+- Types and members available on macOS only are filled in gray and marked `«macOS only»` (unavailable on iOS).
 
 ## 1.4. Related Resources
 

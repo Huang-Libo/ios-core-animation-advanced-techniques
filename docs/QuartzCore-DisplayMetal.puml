@@ -63,12 +63,12 @@ class CARenderer {
   +render()
   +updateBounds()
 }
-class CARemoteLayerClient {
+class CARemoteLayerClient <<macOS only>> #D3D3D3 {
   +clientId : UInt32
   +layer : CALayer?
   +invalidate
 }
-class CARemoteLayerServer {
+class CARemoteLayerServer <<macOS only>> #D3D3D3 {
   +serverPort : mach_port_t
   +{static} sharedServer
 }
@@ -106,6 +106,10 @@ CARemoteLayerServer -[hidden]-> CARemoteLayerClient
 CALayer "0..1" --o "1" CARenderer : layer
 CALayer "0..1" --o "1" CARemoteLayerClient : layer
 CARemoteLayerServer <.. CARemoteLayerClient : serverPort / clientId
-CALayer <.. CARemoteLayerServer : +layerWithRemoteClientId:
+CALayer <.. CARemoteLayerServer : +layerWithRemoteClientId: «macOS only»
+
+legend bottom
+  Gray fill / «macOS only»: available on macOS only, unavailable on iOS.
+endlegend
 
 @enduml

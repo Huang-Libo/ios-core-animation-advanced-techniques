@@ -42,6 +42,7 @@ PlantUML 源文件：[QuartzCore-DisplayMetal.puml](QuartzCore-DisplayMetal.puml
 - 所有图均省略 Deprecated 符号，以及 Foundation 的 `NSObject` 和通用基础协议（`NSCoding`、`NSCopying`、`NSSecureCoding` 等）。
 - `QuartzCore-Summary.puml` 为简略总览，省略叶子子类；详情见 `QuartzCore-Layers.puml`、`QuartzCore-Animations.puml` 和 `QuartzCore-DisplayMetal.puml`。
 - `QuartzCore-Animations.puml` 中的 `CATransaction`、`CACurrentMediaTime()` 和 `CADisplayLink` 是没有对象关联的独立工具。
+- 仅 macOS 可用的类型或方法以灰色填充并标注 `«macOS only»`（iOS 不可用）。
 
 ## 1.4. 相关资源
 
