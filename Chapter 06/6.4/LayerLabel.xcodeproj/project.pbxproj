@@ -81,17 +81,9 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
-		01DFB6DB16CC4F5D006A7A9F /* Images */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Images;
-			sourceTree = "<group>";
-		};
 		01F7242516BEBAF400DB1F0E = {
 			isa = PBXGroup;
 			children = (
-				01DFB6DB16CC4F5D006A7A9F /* Images */,
 				01DFB6B516CC4CDE006A7A9F /* Classes */,
 				01F7243016BEBAF400DB1F0E /* Frameworks */,
 				01F7242F16BEBAF400DB1F0E /* Products */,
