@@ -50,8 +50,8 @@
     [self.containerView addSubview:button2];
     
     //enable rasterization for the translucent button
-    //button2.layer.shouldRasterize = YES;
-    //button2.layer.rasterizationScale = [UIScreen mainScreen].scale;
+//    button2.layer.shouldRasterize = YES;
+//    button2.layer.rasterizationScale = self.view.traitCollection.displayScale;
 }
 
 @end
